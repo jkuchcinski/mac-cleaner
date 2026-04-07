@@ -146,4 +146,4 @@ Aplikacja szuka `docker` przez `env` z rozszerzonym `PATH` (m.in. Homebrew, `Doc
 
 ## Licencja
 
-Jeśli repozytorium nie zawiera pliku licencji, domyślnie traktuj kod jako prywatny — dopisz własny `LICENSE`, jeśli planujesz dystrybucję.
+Projekt jest na licencji **MIT** — zobacz plik [`LICENSE`](LICENSE). Krótko: możesz swobodnie używać, modyfikować i rozpowszechniać kod (także komercyjnie), pod warunkiem zachowania informacji o prawach autorskich i wyłączenia gwarancji.
