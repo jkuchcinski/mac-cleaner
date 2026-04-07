@@ -1,0 +1,32 @@
+"preset.user_caches" = "Benutzer-Caches (~/Library/Caches)";
+"preset.user_logs" = "Benutzer-Protokolle (~/Library/Logs)";
+"preset.xcode_derived_data" = "Xcode DerivedData";
+"preset.xcode_archives" = "Xcode-Archive";
+"preset.core_simulator_caches" = "CoreSimulator-Caches";
+"preset.user_tmp" = "Benutzer-Tempordner (var/folders/…/T)";
+"preset.system_caches" = "System-Caches (/Library/Caches) — Administrator erforderlich";
+"preset.system_logs" = "Systemprotokolle (/private/var/log) — Administrator erforderlich";
+
+"vm.clean.moved_trash" = "In den Papierkorb gelegt: %@ — Speicherplatz wird nach dem Leeren des Papierkorbs frei.";
+"vm.clean.admin_removed" = "Mit Administratorrechten entfernt (geschätzt): %@.";
+"vm.clean.none_selected" = "Keine Elemente zur Verarbeitung ausgewählt.";
+"vm.trash.emptied" = "Papierkorb geleert (geschätzt freigegeben): %@.";
+
+"docker.vm.connecting" = "Verbindung mit Docker Desktop…";
+"docker.vm.unused_images" = "Nicht verwendete Images: %d.";
+"docker.vm.removed" = "Docker-Images entfernt (geschätzt freigegeben): %@.";
+"docker.vm.no_images_selected" = "Keine Images zum Entfernen ausgewählt.";
+
+"trash.error.intro" = "Der Papierkorb konnte nicht über den Finder geleert werden. Unter Systemeinstellungen → Datenschutz & Sicherheit → Automatisierung erlauben Sie Mac Cleaner, den Finder zu steuern (oder leeren Sie den Papierkorb manuell im Finder).";
+"trash.error.finder_line" = "Finder/AppleScript: %@";
+"trash.error.manual_line" = "Manueller Versuch (Auszug): %@";
+"trash.error.manual_more" = "\n… und %d weitere.";
+
+"docker.cli.command_failed" = "Docker (%1$@) wurde mit Code %2$d beendet. %3$@";
+"docker.hint.daemon" = "Keine Verbindung zu Docker Desktop. Starten Sie Docker Desktop und warten Sie, bis die Engine bereit ist.";
+"docker.hint.no_binary" = "Der Befehl „docker“ wurde nicht gefunden. Installieren Sie Docker Desktop oder ergänzen Sie den CLI-Pfad.";
+
+"clean.error.recycle" = "%@: %@";
+"clean.error.admin_not_allowed" = "Pfad außerhalb der Zulassungsliste für den Administrator-Modus: %@";
+"clean.error.admin_failed" = "Administratorvorgang fehlgeschlagen: %@";
+"clean.error.exit_code" = "Code %d";

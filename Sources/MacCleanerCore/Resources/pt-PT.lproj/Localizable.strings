@@ -1,0 +1,32 @@
+"preset.user_caches" = "Caches do utilizador (~/Library/Caches)";
+"preset.user_logs" = "Registos do utilizador (~/Library/Logs)";
+"preset.xcode_derived_data" = "Xcode DerivedData";
+"preset.xcode_archives" = "Arquivos Xcode";
+"preset.core_simulator_caches" = "Caches CoreSimulator";
+"preset.user_tmp" = "Pasta temporária do utilizador (var/folders/…/T)";
+"preset.system_caches" = "Caches do sistema (/Library/Caches) — requer administrador";
+"preset.system_logs" = "Registos do sistema (/private/var/log) — requer administrador";
+
+"vm.clean.moved_trash" = "Movido para o Lixo: %@ — o espaço em disco é libertado após esvaziar o Lixo.";
+"vm.clean.admin_removed" = "Removido com privilégios de administrador (est.): %@.";
+"vm.clean.none_selected" = "Nenhum item selecionado para processar.";
+"vm.trash.emptied" = "Lixo esvaziado (est. libertado): %@.";
+
+"docker.vm.connecting" = "A ligar ao Docker Desktop…";
+"docker.vm.unused_images" = "Imagens não utilizadas: %d.";
+"docker.vm.removed" = "Imagens Docker removidas (est. libertado): %@.";
+"docker.vm.no_images_selected" = "Nenhuma imagem selecionada para remover.";
+
+"trash.error.intro" = "Não foi possível esvaziar o Lixo via Finder. Em Definições do Sistema → Privacidade e segurança → Automatização, permita que o Mac Cleaner controle o Finder (ou esvazie o Lixo manualmente).";
+"trash.error.finder_line" = "Finder/AppleScript: %@";
+"trash.error.manual_line" = "Tentativa manual (excerto): %@";
+"trash.error.manual_more" = "\n… e mais %d.";
+
+"docker.cli.command_failed" = "Docker (%1$@) terminou com o código %2$d. %3$@";
+"docker.hint.daemon" = "Não é possível ligar ao Docker Desktop. Inicie o Docker Desktop e aguarde até o motor estar pronto.";
+"docker.hint.no_binary" = "O comando «docker» não foi encontrado. Instale o Docker Desktop ou adicione o CLI ao PATH.";
+
+"clean.error.recycle" = "%@: %@";
+"clean.error.admin_not_allowed" = "Caminho fora da lista permitida para o modo administrador: %@";
+"clean.error.admin_failed" = "A operação de administrador falhou: %@";
+"clean.error.exit_code" = "Código %d";

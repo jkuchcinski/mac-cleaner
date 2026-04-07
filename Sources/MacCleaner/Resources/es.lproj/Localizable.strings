@@ -1,0 +1,69 @@
+"app.name" = "Mac Cleaner";
+
+"tab.files" = "Archivos";
+"tab.docker" = "Docker";
+
+"files.presets_title" = "Ajustes predefinidos de análisis";
+"files.skip_cloud" = "No analizar el contenido de carpetas sincronizadas en la nube (iCloud Drive, OneDrive, …)";
+"files.risk_show" = "Mostrar candidatos con riesgo hasta:";
+"action.scan" = "Analizar";
+"action.cancel_scan" = "Cancelar análisis";
+"action.clean_selected" = "Limpiar selección";
+"action.estimate_trash" = "Estimar Papelera";
+"action.empty_trash" = "Vaciar Papelera…";
+"files.trash_estimate_fmt" = "Estimación de la Papelera: %@";
+"files.session_total_fmt" = "Esta sesión (total procesado): %@";
+"files.full_disk_hint" = "Si el análisis no ve partes de ~/Library, conceda Acceso completo al disco: Ajustes del sistema → Privacidad y seguridad.";
+"files.progress_fmt" = "Procesados: %d, candidatos: %d, omitidos (nube): %d";
+
+"alert.empty_trash.title" = "¿Vaciar la Papelera?";
+"alert.empty_trash.cancel" = "Cancelar";
+"alert.empty_trash.next" = "Continuar";
+"alert.empty_trash.message_fmt" = "Se eliminarán permanentemente todos los elementos de la Papelera de este usuario (incluidos los añadidos desde Finder), en todos los volúmenes disponibles. No se puede deshacer.\n\nTamaño estimado: %@.";
+"alert.confirm_empty.title" = "Confirmación";
+"alert.confirm_empty.message" = "Entiendo que los archivos desaparecerán de forma permanente y no podré restaurarlos desde esta app.";
+"action.empty_trash_confirm" = "Vaciar Papelera";
+"alert.trash_failed.title" = "No se pudo vaciar la Papelera";
+"button.ok" = "OK";
+
+"table.remove" = "Eliminar";
+"table.path" = "Ruta";
+"table.size" = "Tamaño";
+"table.category" = "Categoría";
+"table.risk" = "Riesgo";
+"table.admin" = "Admin";
+"table.image" = "Imagen";
+
+"label.yes" = "Sí";
+"label.no" = "No";
+
+"risk.1" = "bajo";
+"risk.2" = "bajo+";
+"risk.3" = "medio";
+"risk.4" = "alto";
+"risk.5" = "peligroso";
+"risk.unknown" = "?";
+
+"docker.title" = "Imágenes Docker";
+"docker.blurb" = "El análisis encuentra imágenes a las que no apunta ningún contenedor. Riesgo 2 — capas huérfanas (repositorio «<none>»), 3 — etiquetadas pero no usadas.";
+"docker.risk_show" = "Mostrar con riesgo hasta:";
+"docker.analyzing" = "Analizando imágenes y contenedores…";
+"docker.session_fmt" = "Esta sesión (Docker, aprox.): %@";
+"docker.footer" = "Se requiere Docker Desktop (motor en ejecución) y la CLI `docker` en PATH. «No usada» significa que ningún contenedor (ni detenido) referencia esta imagen. Eliminar la imagen no borra volúmenes.";
+"docker.error_title_single" = "Docker";
+"docker.error_title_plural" = "Errores de Docker";
+"docker.error_intro_fmt" = "Número de mensajes: %d. Compruebe que Docker Desktop está en ejecución, la imagen no la usa un contenedor o capa superior y tiene permiso para `docker rmi`.";
+
+"docker.risk.2" = "huérfana / intermedia";
+"docker.risk.3" = "no usada (etiqueta)";
+
+"sheet.clean_errors.title" = "Algunos elementos no se pudieron mover a la Papelera";
+"sheet.clean_errors.intro_fmt" = "Número de mensajes: %d. Causas habituales: archivos en uso, carpetas protegidas o falta de «Acceso completo al disco» en Ajustes del sistema.";
+"sheet.copy_list" = "Copiar lista";
+"sheet.close" = "Cerrar";
+
+"copyright.prefix" = "Copyright © 2026 ";
+"copyright.suffix" = " y colaboradores de Mac Cleaner";
+"copyright.company" = "Decent Code Sp. z o.o.";
+
+"menu.about" = "Acerca de Mac Cleaner";

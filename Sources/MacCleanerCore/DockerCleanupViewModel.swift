@@ -31,7 +31,7 @@ public final class DockerCleanupViewModel: ObservableObject {
     public func scan() {
         guard !isScanning else { return }
         isScanning = true
-        scanStatus = "Łączenie z Docker Desktop…"
+        scanStatus = MacCleanerCoreL10n.message("docker.vm.connecting")
         dockerErrorLines = []
         candidates = []
 
@@ -42,7 +42,7 @@ public final class DockerCleanupViewModel: ObservableObject {
                 }.value
                 await MainActor.run {
                     self.candidates = found
-                    self.scanStatus = "Nieużywane obrazy: \(found.count)."
+                    self.scanStatus = MacCleanerCoreL10n.message("docker.vm.unused_images", found.count)
                     self.isScanning = false
                 }
             } catch {
@@ -80,10 +80,12 @@ public final class DockerCleanupViewModel: ObservableObject {
         }
 
         if result.removedBytes > 0 {
-            lastSummary =
-                "Usunięto obrazy Dockera (szac. zwolniono): \(ByteFormat.display(bytes: result.removedBytes))."
+            lastSummary = MacCleanerCoreL10n.message(
+                "docker.vm.removed",
+                ByteFormat.display(bytes: result.removedBytes)
+            )
         } else if result.failures.isEmpty, sel.isEmpty {
-            lastSummary = "Nie zaznaczono obrazów do usunięcia."
+            lastSummary = MacCleanerCoreL10n.message("docker.vm.no_images_selected")
         } else if result.failures.isEmpty {
             lastSummary = nil
         }

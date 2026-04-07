@@ -1,0 +1,69 @@
+"app.name" = "Mac Cleaner";
+
+"tab.files" = "Dateien";
+"tab.docker" = "Docker";
+
+"files.presets_title" = "Scan-Voreinstellungen";
+"files.skip_cloud" = "Inhalt cloud-synchronisierter Ordner nicht scannen (iCloud Drive, OneDrive, …)";
+"files.risk_show" = "Kandidaten mit Risiko bis:";
+"action.scan" = "Scannen";
+"action.cancel_scan" = "Scan abbrechen";
+"action.clean_selected" = "Ausgewählte bereinigen";
+"action.estimate_trash" = "Papierkorb schätzen";
+"action.empty_trash" = "Papierkorb leeren…";
+"files.trash_estimate_fmt" = "Papierkorb (geschätzt): %@";
+"files.session_total_fmt" = "Diese Sitzung (insgesamt verarbeitet): %@";
+"files.full_disk_hint" = "Wenn der Scan Teile von ~/Library übersieht, erteilen Sie „Vollständiger Festplattenzugriff“: Systemeinstellungen → Datenschutz & Sicherheit.";
+"files.progress_fmt" = "Verarbeitet: %d, Kandidaten: %d, übersprungen (Cloud): %d";
+
+"alert.empty_trash.title" = "Papierkorb leeren?";
+"alert.empty_trash.cancel" = "Abbrechen";
+"alert.empty_trash.next" = "Weiter";
+"alert.empty_trash.message_fmt" = "Alle Elemente im Papierkorb dieses Benutzers werden dauerhaft gelöscht (auch über den Finder hinzugefügte), auf allen verfügbaren Volumes. Dies kann nicht rückgängig gemacht werden.\n\nGeschätzte Größe: %@.";
+"alert.confirm_empty.title" = "Bestätigung";
+"alert.confirm_empty.message" = "Ich verstehe, dass die Dateien unwiederbringlich gelöscht werden und aus dieser App nicht wiederhergestellt werden können.";
+"action.empty_trash_confirm" = "Papierkorb leeren";
+"alert.trash_failed.title" = "Papierkorb konnte nicht geleert werden";
+"button.ok" = "OK";
+
+"table.remove" = "Entfernen";
+"table.path" = "Pfad";
+"table.size" = "Größe";
+"table.category" = "Kategorie";
+"table.risk" = "Risiko";
+"table.admin" = "Admin";
+"table.image" = "Image";
+
+"label.yes" = "Ja";
+"label.no" = "Nein";
+
+"risk.1" = "niedrig";
+"risk.2" = "niedrig+";
+"risk.3" = "mittel";
+"risk.4" = "hoch";
+"risk.5" = "gefährlich";
+"risk.unknown" = "?";
+
+"docker.title" = "Docker-Images";
+"docker.blurb" = "Der Scan findet Images, auf die kein Container verweist. Risiko 2 — hängende Layer (Repository „<none>“), 3 — getaggt, aber ungenutzt.";
+"docker.risk_show" = "Mit Risiko bis:";
+"docker.analyzing" = "Images und Container werden analysiert…";
+"docker.session_fmt" = "Diese Sitzung (Docker, geschätzt): %@";
+"docker.footer" = "Docker Desktop (laufende Engine) und die `docker`-CLI im PATH sind erforderlich. „Ungenutzt“ bedeutet: kein Container (auch nicht angehaltener) verweist auf dieses Image. Volumes werden nicht gelöscht.";
+"docker.error_title_single" = "Docker";
+"docker.error_title_plural" = "Docker-Fehler";
+"docker.error_intro_fmt" = "Anzahl Meldungen: %d. Prüfen Sie, ob Docker Desktop läuft, das Image nicht von einem Container oder Eltern-Layer genutzt wird und Sie `docker rmi` ausführen dürfen.";
+
+"docker.risk.2" = "hängend / Zwischen";
+"docker.risk.3" = "ungenutzt (Tag)";
+
+"sheet.clean_errors.title" = "Einige Elemente konnten nicht in den Papierkorb gelegt werden";
+"sheet.clean_errors.intro_fmt" = "Anzahl Meldungen: %d. Häufige Ursachen: Dateien in Benutzung, geschützte Ordner oder fehlender „Vollständiger Festplattenzugriff“ in den Systemeinstellungen.";
+"sheet.copy_list" = "Liste kopieren";
+"sheet.close" = "Schließen";
+
+"copyright.prefix" = "Copyright © 2026 ";
+"copyright.suffix" = " und Mac Cleaner-Mitwirkende";
+"copyright.company" = "Decent Code Sp. z o.o.";
+
+"menu.about" = "Über Mac Cleaner";

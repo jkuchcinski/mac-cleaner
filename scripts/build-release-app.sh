@@ -23,6 +23,29 @@ mkdir -p "$APP/Contents/Resources"
 cp "$BIN" "$APP/Contents/MacOS/MacCleaner"
 chmod +x "$APP/Contents/MacOS/MacCleaner"
 
+echo "==> Zasoby SPM (*.bundle)"
+while IFS= read -r b; do
+  echo "    $(basename "$b")"
+  cp -R "$b" "$APP/Contents/Resources/"
+done < <(find "$BIN_DIR" -maxdepth 1 -name "*.bundle" 2>/dev/null)
+
+echo "==> InfoPlist.strings (lokalizacja nazwy aplikacji w menu)"
+for lproj in "$ROOT/Sources/MacCleaner/Resources"/*.lproj; do
+  [[ -d "$lproj" ]] || continue
+  name="$(basename "$lproj")"
+  if [[ -f "$lproj/InfoPlist.strings" ]]; then
+    mkdir -p "$APP/Contents/Resources/$name"
+    cp "$lproj/InfoPlist.strings" "$APP/Contents/Resources/$name/"
+  fi
+done
+
+echo "==> Ikona aplikacji"
+chmod +x "$ROOT/scripts/generate-app-icon.sh"
+"$ROOT/scripts/generate-app-icon.sh" "$ROOT/Sources/MacCleaner/Resources/AppIconSource.png" "$DIST"
+if [[ -f "$DIST/AppIcon.icns" ]]; then
+  cp "$DIST/AppIcon.icns" "$APP/Contents/Resources/AppIcon.icns"
+fi
+
 cat > "$APP/Contents/Info.plist" <<'PLIST'
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
@@ -46,6 +69,8 @@ cat > "$APP/Contents/Info.plist" <<'PLIST'
 	<string>13.0</string>
 	<key>NSHighResolutionCapable</key>
 	<true/>
+	<key>CFBundleIconFile</key>
+	<string>AppIcon</string>
 </dict>
 </plist>
 PLIST

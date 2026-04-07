@@ -1,0 +1,32 @@
+"preset.user_caches" = "Uživatelské mezipaměti (~/Library/Caches)";
+"preset.user_logs" = "Uživatelské protokoly (~/Library/Logs)";
+"preset.xcode_derived_data" = "Xcode DerivedData";
+"preset.xcode_archives" = "Archivy Xcode";
+"preset.core_simulator_caches" = "Mezipaměti CoreSimulator";
+"preset.user_tmp" = "Dočasná složka uživatele (var/folders/…/T)";
+"preset.system_caches" = "Systémové mezipaměti (/Library/Caches) — vyžaduje správce";
+"preset.system_logs" = "Systémové protokoly (/private/var/log) — vyžaduje správce";
+
+"vm.clean.moved_trash" = "Přesunuto do Koše: %@ — místo na disku se uvolní po vyprázdnění Koše.";
+"vm.clean.admin_removed" = "Odstraněno se správcovskými oprávněními (odhad): %@.";
+"vm.clean.none_selected" = "Nejsou vybrány žádné položky ke zpracování.";
+"vm.trash.emptied" = "Koš vyprázdněn (odhad uvolněno): %@.";
+
+"docker.vm.connecting" = "Připojování k Docker Desktopu…";
+"docker.vm.unused_images" = "Nepoužívané image: %d.";
+"docker.vm.removed" = "Image Docker odstraněny (odhad uvolněno): %@.";
+"docker.vm.no_images_selected" = "Nejsou vybrány žádné image k odstranění.";
+
+"trash.error.intro" = "Koš se nepodařilo vyprázdnit přes Finder. V Nastavení systému → Soukromí a zabezpečení → Automatizace povolte aplikaci Mac Cleaner ovládat Finder (nebo Koš vyprázdněte ručně).";
+"trash.error.finder_line" = "Finder/AppleScript: %@";
+"trash.error.manual_line" = "Ruční pokus (výňatek): %@";
+"trash.error.manual_more" = "\n… a dalších %d.";
+
+"docker.cli.command_failed" = "Docker (%1$@) skončil s kódem %2$d. %3$@";
+"docker.hint.daemon" = "Nelze se připojit k Docker Desktopu. Spusťte Docker Desktop a počkejte, až bude engine připraven.";
+"docker.hint.no_binary" = "Příkaz „docker“ nebyl nalezen. Nainstalujte Docker Desktop nebo přidejte CLI do PATH.";
+
+"clean.error.recycle" = "%@: %@";
+"clean.error.admin_not_allowed" = "Cesta mimo seznam povolených pro režim správce: %@";
+"clean.error.admin_failed" = "Operace správce se nezdařila: %@";
+"clean.error.exit_code" = "Kód %d";

@@ -1,0 +1,38 @@
+/* Presets */
+"preset.user_caches" = "User caches (~/Library/Caches)";
+"preset.user_logs" = "User logs (~/Library/Logs)";
+"preset.xcode_derived_data" = "Xcode DerivedData";
+"preset.xcode_archives" = "Xcode Archives";
+"preset.core_simulator_caches" = "CoreSimulator caches";
+"preset.user_tmp" = "User temporary folder (var/folders/…/T)";
+"preset.system_caches" = "System caches (/Library/Caches) — requires administrator";
+"preset.system_logs" = "System logs (/private/var/log) — requires administrator";
+
+/* File cleanup summaries */
+"vm.clean.moved_trash" = "Moved to Trash: %@ — space is reclaimed after you empty the Trash.";
+"vm.clean.admin_removed" = "Removed with administrator privileges (est.): %@.";
+"vm.clean.none_selected" = "No items were selected to process.";
+"vm.trash.emptied" = "Emptied Trash (est. freed): %@.";
+
+/* Docker */
+"docker.vm.connecting" = "Connecting to Docker Desktop…";
+"docker.vm.unused_images" = "Unused images: %d.";
+"docker.vm.removed" = "Removed Docker images (est. freed): %@.";
+"docker.vm.no_images_selected" = "No images selected for removal.";
+
+/* Trash empty error */
+"trash.error.intro" = "Could not empty the Trash via Finder. In System Settings → Privacy & Security → Automation, allow Mac Cleaner to control Finder (or empty the Trash manually from Finder).";
+"trash.error.finder_line" = "Finder/AppleScript: %@";
+"trash.error.manual_line" = "Manual attempt (excerpt): %@";
+"trash.error.manual_more" = "\n…and %d more.";
+
+/* Docker CLI */
+"docker.cli.command_failed" = "Docker (%1$@) exited with code %2$d. %3$@";
+"docker.hint.daemon" = "Cannot connect to Docker Desktop. Start Docker Desktop and wait until the engine is ready.";
+"docker.hint.no_binary" = "The “docker” command was not found. Install Docker Desktop or add the CLI to PATH.";
+
+/* Clean service */
+"clean.error.recycle" = "%@: %@";
+"clean.error.admin_not_allowed" = "Path outside allowlist for administrator mode: %@";
+"clean.error.admin_failed" = "Administrator operation failed: %@";
+"clean.error.exit_code" = "Code %d";

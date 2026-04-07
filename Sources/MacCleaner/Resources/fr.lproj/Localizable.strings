@@ -1,0 +1,69 @@
+"app.name" = "Mac Cleaner";
+
+"tab.files" = "Fichiers";
+"tab.docker" = "Docker";
+
+"files.presets_title" = "Préréglages d’analyse";
+"files.skip_cloud" = "Ne pas analyser le contenu des dossiers synchronisés dans le cloud (iCloud Drive, OneDrive, …)";
+"files.risk_show" = "Afficher les éléments à risque jusqu’à :";
+"action.scan" = "Analyser";
+"action.cancel_scan" = "Annuler l’analyse";
+"action.clean_selected" = "Nettoyer la sélection";
+"action.estimate_trash" = "Estimer la Corbeille";
+"action.empty_trash" = "Vider la Corbeille…";
+"files.trash_estimate_fmt" = "Estimation Corbeille : %@";
+"files.session_total_fmt" = "Cette session (total traité) : %@";
+"files.full_disk_hint" = "Si l’analyse ignore des parties de ~/Library, accordez l’accès complet au disque : Réglages système → Confidentialité et sécurité.";
+"files.progress_fmt" = "Traités : %d, candidats : %d, ignorés (cloud) : %d";
+
+"alert.empty_trash.title" = "Vider la Corbeille ?";
+"alert.empty_trash.cancel" = "Annuler";
+"alert.empty_trash.next" = "Continuer";
+"alert.empty_trash.message_fmt" = "Tous les éléments de la Corbeille de cet utilisateur seront définitivement supprimés (y compris ceux ajoutés depuis le Finder), sur tous les volumes disponibles. Action irréversible.\n\nTaille estimée : %@.";
+"alert.confirm_empty.title" = "Confirmation";
+"alert.confirm_empty.message" = "Je comprends que les fichiers disparaîtront définitivement et ne pourront pas être restaurés depuis cette app.";
+"action.empty_trash_confirm" = "Vider la Corbeille";
+"alert.trash_failed.title" = "Impossible de vider la Corbeille";
+"button.ok" = "OK";
+
+"table.remove" = "Supprimer";
+"table.path" = "Chemin";
+"table.size" = "Taille";
+"table.category" = "Catégorie";
+"table.risk" = "Risque";
+"table.admin" = "Admin";
+"table.image" = "Image";
+
+"label.yes" = "Oui";
+"label.no" = "Non";
+
+"risk.1" = "faible";
+"risk.2" = "faible+";
+"risk.3" = "moyen";
+"risk.4" = "élevé";
+"risk.5" = "dangereux";
+"risk.unknown" = "?";
+
+"docker.title" = "Images Docker";
+"docker.blurb" = "L’analyse repère les images qu’aucun conteneur ne référence. Risque 2 — couches orphelines (dépôt « <none> »), 3 — étiquetées mais inutilisées.";
+"docker.risk_show" = "Afficher avec risque jusqu’à :";
+"docker.analyzing" = "Analyse des images et conteneurs…";
+"docker.session_fmt" = "Cette session (Docker, est.) : %@";
+"docker.footer" = "Docker Desktop (moteur actif) et la CLI `docker` dans le PATH sont requis. « Inutilisé » signifie qu’aucun conteneur (même arrêté) ne référence cette image. La suppression n’efface pas les volumes.";
+"docker.error_title_single" = "Docker";
+"docker.error_title_plural" = "Erreurs Docker";
+"docker.error_intro_fmt" = "Nombre de messages : %d. Vérifiez que Docker Desktop est lancé, que l’image n’est pas utilisée par un conteneur ou une couche parente, et que vous pouvez exécuter `docker rmi`.";
+
+"docker.risk.2" = "orpheline / intermédiaire";
+"docker.risk.3" = "inutilisée (étiquette)";
+
+"sheet.clean_errors.title" = "Certains éléments n’ont pas pu être mis dans la Corbeille";
+"sheet.clean_errors.intro_fmt" = "Nombre de messages : %d. Causes fréquentes : fichiers utilisés, dossiers protégés ou absence d’« Accès complet au disque » dans les Réglages système.";
+"sheet.copy_list" = "Copier la liste";
+"sheet.close" = "Fermer";
+
+"copyright.prefix" = "Copyright © 2026 ";
+"copyright.suffix" = " et contributeurs Mac Cleaner";
+"copyright.company" = "Decent Code Sp. z o.o.";
+
+"menu.about" = "À propos de Mac Cleaner";

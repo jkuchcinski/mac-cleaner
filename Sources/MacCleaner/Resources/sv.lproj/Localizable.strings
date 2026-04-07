@@ -1,0 +1,69 @@
+"app.name" = "Mac Cleaner";
+
+"tab.files" = "Filer";
+"tab.docker" = "Docker";
+
+"files.presets_title" = "Förinställningar för skanning";
+"files.skip_cloud" = "Skanna inte innehåll i molnsynkade mappar (iCloud Drive, OneDrive, …)";
+"files.risk_show" = "Visa kandidater med risk upp till:";
+"action.scan" = "Skanna";
+"action.cancel_scan" = "Avbryt skanning";
+"action.clean_selected" = "Rensa markerade";
+"action.estimate_trash" = "Uppskatta papperskorgen";
+"action.empty_trash" = "Töm papperskorgen…";
+"files.trash_estimate_fmt" = "Uppskattning papperskorg: %@";
+"files.session_total_fmt" = "Denna session (totalt bearbetat): %@";
+"files.full_disk_hint" = "Om skanningen missar delar av ~/Library, ge fullständig diskåtkomst: Systeminställningar → Integritet och säkerhet.";
+"files.progress_fmt" = "Bearbetade: %d, kandidater: %d, hoppade över (moln): %d";
+
+"alert.empty_trash.title" = "Tömma papperskorgen?";
+"alert.empty_trash.cancel" = "Avbryt";
+"alert.empty_trash.next" = "Fortsätt";
+"alert.empty_trash.message_fmt" = "Allt i papperskorgen för denna användare tas bort permanent (även filer tillagda via Finder), på alla tillgängliga volymer. Kan inte ångras.\n\nUppskattad storlek: %@.";
+"alert.confirm_empty.title" = "Bekräftelse";
+"alert.confirm_empty.message" = "Jag förstår att filer försvinner permanent och inte kan återställas från denna app.";
+"action.empty_trash_confirm" = "Töm papperskorgen";
+"alert.trash_failed.title" = "Kunde inte tömma papperskorgen";
+"button.ok" = "OK";
+
+"table.remove" = "Ta bort";
+"table.path" = "Sökväg";
+"table.size" = "Storlek";
+"table.category" = "Kategori";
+"table.risk" = "Risk";
+"table.admin" = "Admin";
+"table.image" = "Avbildning";
+
+"label.yes" = "Ja";
+"label.no" = "Nej";
+
+"risk.1" = "låg";
+"risk.2" = "låg+";
+"risk.3" = "medel";
+"risk.4" = "hög";
+"risk.5" = "farlig";
+"risk.unknown" = "?";
+
+"docker.title" = "Docker-avbildningar";
+"docker.blurb" = "Skanningen hittar avbildningar som ingen container refererar till. Risk 2 — hängande lager (repository „<none>”), 3 — taggade men oanvända.";
+"docker.risk_show" = "Visa med risk upp till:";
+"docker.analyzing" = "Analyserar avbildningar och containrar…";
+"docker.session_fmt" = "Denna session (Docker, uppskattat): %@";
+"docker.footer" = "Docker Desktop (motor igång) och `docker`-CLI i PATH krävs. „Oanvänd“ betyder att ingen container (inte ens stoppad) refererar till avbildningen. Volymer raderas inte.";
+"docker.error_title_single" = "Docker";
+"docker.error_title_plural" = "Docker-fel";
+"docker.error_intro_fmt" = "Antal meddelanden: %d. Kontrollera att Docker Desktop körs, avbildningen inte används av en container eller överliggande lager och att du kan köra `docker rmi`.";
+
+"docker.risk.2" = "hängande / mellan";
+"docker.risk.3" = "oanvänd (tagg)";
+
+"sheet.clean_errors.title" = "Vissa objekt kunde inte flyttas till papperskorgen";
+"sheet.clean_errors.intro_fmt" = "Antal meddelanden: %d. Vanliga orsaker: filer i användning, skyddade mappar eller saknad „fullständig diskåtkomst“ i Systeminställningar.";
+"sheet.copy_list" = "Kopiera lista";
+"sheet.close" = "Stäng";
+
+"copyright.prefix" = "Copyright © 2026 ";
+"copyright.suffix" = " och Mac Cleaner-bidragsgivare";
+"copyright.company" = "Decent Code Sp. z o.o.";
+
+"menu.about" = "Om Mac Cleaner";

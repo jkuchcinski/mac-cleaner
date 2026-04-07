@@ -1,0 +1,32 @@
+"preset.user_caches" = "Gebruikerscaches (~/Library/Caches)";
+"preset.user_logs" = "Gebruikerslogboeken (~/Library/Logs)";
+"preset.xcode_derived_data" = "Xcode DerivedData";
+"preset.xcode_archives" = "Xcode-archieven";
+"preset.core_simulator_caches" = "CoreSimulator-caches";
+"preset.user_tmp" = "Tijdelijke map van gebruiker (var/folders/…/T)";
+"preset.system_caches" = "Systeemcaches (/Library/Caches) — beheerder vereist";
+"preset.system_logs" = "Systeemlogboeken (/private/var/log) — beheerder vereist";
+
+"vm.clean.moved_trash" = "Naar de Prullenbak verplaatst: %@ — schijfruimte komt vrij na legen van de Prullenbak.";
+"vm.clean.admin_removed" = "Verwijderd met beheerdersrechten (geschat): %@.";
+"vm.clean.none_selected" = "Geen items geselecteerd om te verwerken.";
+"vm.trash.emptied" = "Prullenbak geleegd (geschat vrijgekomen): %@.";
+
+"docker.vm.connecting" = "Verbinden met Docker Desktop…";
+"docker.vm.unused_images" = "Ongebruikte images: %d.";
+"docker.vm.removed" = "Docker-images verwijderd (geschat vrijgekomen): %@.";
+"docker.vm.no_images_selected" = "Geen images geselecteerd om te verwijderen.";
+
+"trash.error.intro" = "Kan de Prullenbak niet via Finder legen. Sta in Systeeminstellingen → Privacy en beveiliging → Automatisering toe dat Mac Cleaner Finder bestuurt (of leeg de Prullenbak handmatig).";
+"trash.error.finder_line" = "Finder/AppleScript: %@";
+"trash.error.manual_line" = "Handmatige poging (fragment): %@";
+"trash.error.manual_more" = "\n… en nog %d.";
+
+"docker.cli.command_failed" = "Docker (%1$@) beëindigd met code %2$d. %3$@";
+"docker.hint.daemon" = "Kan geen verbinding maken met Docker Desktop. Start Docker Desktop en wacht tot de engine klaar is.";
+"docker.hint.no_binary" = "Opdracht «docker» niet gevonden. Installeer Docker Desktop of voeg de CLI toe aan PATH.";
+
+"clean.error.recycle" = "%@: %@";
+"clean.error.admin_not_allowed" = "Pad buiten toegestane lijst voor beheerdersmodus: %@";
+"clean.error.admin_failed" = "Beheerdersbewerking mislukt: %@";
+"clean.error.exit_code" = "Code %d";

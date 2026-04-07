@@ -10,7 +10,7 @@ public enum DockerCLIError: Error, LocalizedError, Sendable {
             return hint
         case let .commandFailed(code, stderr, cmd):
             let err = stderr.trimmingCharacters(in: .whitespacesAndNewlines)
-            return "Docker (\(cmd)) zakończył się kodem \(code). \(err)"
+            return MacCleanerCoreL10n.message("docker.cli.command_failed", cmd, code, err)
         }
     }
 }
@@ -51,12 +51,12 @@ public enum DockerCLI: Sendable {
                 || stderr.contains("Is the docker daemon running")
                 || stdout.contains("Cannot connect to the Docker daemon") {
                 throw DockerCLIError.dockerNotFound(
-                    hint: "Nie można połączyć się z Docker Desktop. Uruchom Docker Desktop i poczekaj, aż silnik będzie gotowy."
+                    hint: MacCleanerCoreL10n.message("docker.hint.daemon")
                 )
             }
             if stderr.contains("executable file not found") || stderr.contains("No such file or directory") {
                 throw DockerCLIError.dockerNotFound(
-                    hint: "Nie znaleziono polecenia `docker`. Zainstaluj Docker Desktop lub dodaj CLI do PATH."
+                    hint: MacCleanerCoreL10n.message("docker.hint.no_binary")
                 )
             }
             throw DockerCLIError.commandFailed(

@@ -9,13 +9,13 @@ struct CleanErrorsSheet: View {
     let onDismiss: () -> Void
 
     init(
-        title: String = "Część pozycji nie trafiła do Kosza",
+        title: String? = nil,
         intro: String? = nil,
         lines: [String],
         onDismiss: @escaping () -> Void
     ) {
-        self.title = title
-        self.intro = intro ?? Self.defaultFileIntro(count: lines.count)
+        self.title = title ?? String(localized: String.LocalizationValue("sheet.clean_errors.title"), bundle: .module)
+        self.intro = intro ?? Self.defaultIntro(count: lines.count)
         self.lines = lines
         self.onDismiss = onDismiss
     }
@@ -49,12 +49,12 @@ struct CleanErrorsSheet: View {
             Divider()
 
             HStack {
-                Button("Kopiuj listę") {
+                Button("sheet.copy_list") {
                     NSPasteboard.general.clearContents()
                     NSPasteboard.general.setString(lines.joined(separator: "\n"), forType: .string)
                 }
                 Spacer()
-                Button("Zamknij") {
+                Button("sheet.close") {
                     onDismiss()
                 }
                 .keyboardShortcut(.defaultAction)
@@ -67,9 +67,7 @@ struct CleanErrorsSheet: View {
         }
     }
 
-    private static func defaultFileIntro(count: Int) -> String {
-        "Liczba komunikatów: \(count). Często przyczyną jest to, że pliki są używane przez inne aplikacje, " +
-            "system blokuje przeniesienie (np. foldery chronione) albo aplikacja nie ma „Pełnego dostępu do dysku” " +
-            "w Ustawieniach systemowych → Prywatność i bezpieczeństwo."
+    private static func defaultIntro(count: Int) -> String {
+        MacCleanerL10n.ui("sheet.clean_errors.intro_fmt", count)
     }
 }

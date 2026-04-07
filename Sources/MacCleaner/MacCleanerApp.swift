@@ -13,7 +13,7 @@ struct MacCleanerApp: App {
     }
 
     var body: some Scene {
-        WindowGroup("Mac Cleaner") {
+        WindowGroup("app.name") {
             ContentView()
                 .environmentObject(fileModel)
                 .environmentObject(dockerModel)

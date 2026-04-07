@@ -1,0 +1,32 @@
+"preset.user_caches" = "Cachés de usuario (~/Library/Caches)";
+"preset.user_logs" = "Registros de usuario (~/Library/Logs)";
+"preset.xcode_derived_data" = "Xcode DerivedData";
+"preset.xcode_archives" = "Archivos de Xcode";
+"preset.core_simulator_caches" = "Cachés de CoreSimulator";
+"preset.user_tmp" = "Carpeta temporal del usuario (var/folders/…/T)";
+"preset.system_caches" = "Cachés del sistema (/Library/Caches) — requiere administrador";
+"preset.system_logs" = "Registros del sistema (/private/var/log) — requiere administrador";
+
+"vm.clean.moved_trash" = "Movido a la Papelera: %@ — el espacio se recupera al vaciar la Papelera.";
+"vm.clean.admin_removed" = "Eliminado con privilegios de administrador (aprox.): %@.";
+"vm.clean.none_selected" = "No hay elementos seleccionados para procesar.";
+"vm.trash.emptied" = "Papelera vaciada (aprox. liberado): %@.";
+
+"docker.vm.connecting" = "Conectando con Docker Desktop…";
+"docker.vm.unused_images" = "Imágenes no usadas: %d.";
+"docker.vm.removed" = "Imágenes de Docker eliminadas (aprox. liberado): %@.";
+"docker.vm.no_images_selected" = "No hay imágenes seleccionadas para eliminar.";
+
+"trash.error.intro" = "No se pudo vaciar la Papelera desde Finder. En Ajustes del sistema → Privacidad y seguridad → Automatización, permita que Mac Cleaner controle Finder (o vacíe la Papelera manualmente).";
+"trash.error.finder_line" = "Finder/AppleScript: %@";
+"trash.error.manual_line" = "Intento manual (extracto): %@";
+"trash.error.manual_more" = "\n… y %d más.";
+
+"docker.cli.command_failed" = "Docker (%1$@) terminó con el código %2$d. %3$@";
+"docker.hint.daemon" = "No se puede conectar a Docker Desktop. Inicie Docker Desktop y espere a que el motor esté listo.";
+"docker.hint.no_binary" = "No se encontró el comando «docker». Instale Docker Desktop o añada el CLI al PATH.";
+
+"clean.error.recycle" = "%@: %@";
+"clean.error.admin_not_allowed" = "Ruta fuera de la lista permitida para el modo administrador: %@";
+"clean.error.admin_failed" = "La operación de administrador falló: %@";
+"clean.error.exit_code" = "Código %d";

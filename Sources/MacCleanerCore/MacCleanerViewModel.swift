@@ -105,14 +105,22 @@ public final class MacCleanerViewModel: ObservableObject {
         var parts: [String] = []
         if result.movedToTrashBytes > 0 {
             parts.append(
-                "Przeniesiono do Kosza: \(ByteFormat.display(bytes: result.movedToTrashBytes)) — miejsce na dysku zwolni się po opróżnieniu Kosza."
+                MacCleanerCoreL10n.message(
+                    "vm.clean.moved_trash",
+                    ByteFormat.display(bytes: result.movedToTrashBytes)
+                )
             )
         }
         if result.privilegedRemovedBytes > 0 {
-            parts.append("Usunięto z uprawnieniami administratora (szac.): \(ByteFormat.display(bytes: result.privilegedRemovedBytes)).")
+            parts.append(
+                MacCleanerCoreL10n.message(
+                    "vm.clean.admin_removed",
+                    ByteFormat.display(bytes: result.privilegedRemovedBytes)
+                )
+            )
         }
         if result.successBytes == 0, result.errors.isEmpty {
-            parts.append("Nie zaznaczono pozycji do przetworzenia.")
+            parts.append(MacCleanerCoreL10n.message("vm.clean.none_selected"))
         }
 
         sessionProcessedBytes += result.successBytes
@@ -137,8 +145,10 @@ public final class MacCleanerViewModel: ObservableObject {
         defer { isEmptyingTrash = false }
         let removed = try await TrashService.emptyTrash()
         sessionProcessedBytes += removed
-        lastSessionSummary =
-            "Opróżniono Kosz (szac. zwolniono): \(ByteFormat.display(bytes: removed))."
+        lastSessionSummary = MacCleanerCoreL10n.message(
+            "vm.trash.emptied",
+            ByteFormat.display(bytes: removed)
+        )
         trashEstimateBytes = 0
         return removed
     }

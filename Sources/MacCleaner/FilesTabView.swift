@@ -19,18 +19,16 @@ struct FilesTabView: View {
                     .padding(.bottom, 4)
             }
             if model.sessionProcessedBytes > 0 {
-                Text("Ta sesja (przetworzono łącznie): \(ByteFormat.display(bytes: model.sessionProcessedBytes))")
+                Text(MacCleanerL10n.ui("files.session_total_fmt", ByteFormat.display(bytes: model.sessionProcessedBytes)))
                     .font(.headline)
             }
             progressSection
             Divider()
             candidateTable
             Spacer(minLength: 0)
-            Text(
-                "Jeśli skan nie widzi części ~/Library, nadaj aplikacji Pełny dostęp do dysku: Ustawienia systemowe → Prywatność i bezpieczeństwo → Pełny dostęp do dysku."
-            )
-            .font(.caption2)
-            .foregroundStyle(.tertiary)
+            Text("files.full_disk_hint")
+                .font(.caption2)
+                .foregroundStyle(.tertiary)
         }
         .padding(16)
         .onAppear {
@@ -44,9 +42,9 @@ struct FilesTabView: View {
                 model.cleanErrorLines = []
             }
         }
-        .alert("Opróżnić Kosz?", isPresented: $showEmptyTrashStep1) {
-            Button("Anuluj", role: .cancel) {}
-            Button("Dalej", role: .destructive) {
+        .alert("alert.empty_trash.title", isPresented: $showEmptyTrashStep1) {
+            Button("alert.empty_trash.cancel", role: .cancel) {}
+            Button("alert.empty_trash.next", role: .destructive) {
                 showEmptyTrashStep1 = false
                 DispatchQueue.main.async {
                     showEmptyTrashStep2 = true
@@ -54,14 +52,15 @@ struct FilesTabView: View {
             }
         } message: {
             Text(
-                "Zostanie trwale usunięta cała zawartość Kosza na tym koncie (także pliki wrzucone ręcznie z Findera), " +
-                    "na wszystkich dostępnych woluminach. Operacja jest nieodwracalna.\n\n" +
-                    "Szacowany rozmiar: \(ByteFormat.display(bytes: model.trashEstimateBytes ?? 0))."
+                MacCleanerL10n.ui(
+                    "alert.empty_trash.message_fmt",
+                    ByteFormat.display(bytes: model.trashEstimateBytes ?? 0)
+                )
             )
         }
-        .alert("Potwierdzenie", isPresented: $showEmptyTrashStep2) {
-            Button("Anuluj", role: .cancel) {}
-            Button("Opróżnij Kosz", role: .destructive) {
+        .alert("alert.confirm_empty.title", isPresented: $showEmptyTrashStep2) {
+            Button("alert.empty_trash.cancel", role: .cancel) {}
+            Button("action.empty_trash_confirm", role: .destructive) {
                 Task {
                     do {
                         _ = try await model.performEmptyTrash()
@@ -71,13 +70,13 @@ struct FilesTabView: View {
                 }
             }
         } message: {
-            Text("Rozumiem, że pliki znikną na stałe i nie będzie można ich przywrócić z tej aplikacji.")
+            Text("alert.confirm_empty.message")
         }
-        .alert("Nie udało się opróżnić Kosza", isPresented: Binding(
+        .alert("alert.trash_failed.title", isPresented: Binding(
             get: { emptyTrashError != nil },
             set: { if !$0 { emptyTrashError = nil } }
         )) {
-            Button("OK", role: .cancel) { emptyTrashError = nil }
+            Button("button.ok", role: .cancel) { emptyTrashError = nil }
         } message: {
             Text(emptyTrashError ?? "")
         }
@@ -85,7 +84,7 @@ struct FilesTabView: View {
 
     private var controls: some View {
         VStack(alignment: .leading, spacing: 10) {
-            Text("Presety skanowania")
+            Text("files.presets_title")
                 .font(.subheadline.weight(.semibold))
             LazyVGrid(columns: [GridItem(.adaptive(minimum: 220), alignment: .leading)], alignment: .leading, spacing: 6) {
                 ForEach(BuiltinRules.Preset.allCases) { preset in
@@ -96,15 +95,15 @@ struct FilesTabView: View {
                             else { model.enabledPresets.remove(preset) }
                         }
                     )) {
-                        Text(preset.rawValue)
+                        Text(MacCleanerCoreL10n.message(preset.localizationKey))
                             .font(.caption)
                     }
                 }
             }
-            Toggle("Nie skanuj zawartości folderów chmurowych (iCloud Drive, OneDrive, …)", isOn: $model.skipCloudFolders)
+            Toggle("files.skip_cloud", isOn: $model.skipCloudFolders)
                 .font(.caption)
             HStack(spacing: 12) {
-                Text("Pokaż kandydatów z ryzykiem do:")
+                Text("files.risk_show")
                 Picker("", selection: $model.maxRiskShown) {
                     ForEach(1 ... 5, id: \.self) { r in
                         Text("\(r) — \(riskLabel(r))").tag(r)
@@ -112,30 +111,30 @@ struct FilesTabView: View {
                 }
                 .frame(width: 220)
                 Spacer()
-                Button("Skanuj") {
+                Button("action.scan") {
                     model.scan()
                 }
                 .disabled(model.isScanning || model.enabledPresets.isEmpty)
                 if model.isScanning {
-                    Button("Anuluj skan") {
+                    Button("action.cancel_scan") {
                         model.cancelScan()
                     }
                 }
-                Button("Wyczyść zaznaczone") {
+                Button("action.clean_selected") {
                     Task { await model.clean() }
                 }
                 .disabled(model.isCleaning || model.visibleCandidates.filter(\.isSelected).isEmpty)
-                Button("Oszacuj Kosz") {
+                Button("action.estimate_trash") {
                     model.refreshTrashEstimate()
                 }
-                Button("Opróżnij Kosz…") {
+                Button("action.empty_trash") {
                     model.refreshTrashEstimate()
                     showEmptyTrashStep1 = true
                 }
                 .disabled(model.isEmptyingTrash)
             }
             if let est = model.trashEstimateBytes {
-                Text("Szacunek Kosza: \(ByteFormat.display(bytes: est))")
+                Text(MacCleanerL10n.ui("files.trash_estimate_fmt", ByteFormat.display(bytes: est)))
                     .font(.caption)
                     .foregroundStyle(.secondary)
             }
@@ -148,9 +147,12 @@ struct FilesTabView: View {
                 VStack(alignment: .leading, spacing: 6) {
                     ProgressView()
                     Text(
-                        "Przetworzono: \(model.scanProgress.itemsProcessed), " +
-                            "kandydaci: \(model.scanProgress.candidatesFound), " +
-                            "pominięto (chmura): \(model.scanProgress.skippedCloudItems)"
+                        MacCleanerL10n.ui(
+                            "files.progress_fmt",
+                            model.scanProgress.itemsProcessed,
+                            model.scanProgress.candidatesFound,
+                            model.scanProgress.skippedCloudItems
+                        )
                     )
                     .font(.caption.monospacedDigit())
                     .foregroundStyle(.secondary)
@@ -161,7 +163,7 @@ struct FilesTabView: View {
 
     private var candidateTable: some View {
         Table(model.visibleCandidates) {
-            TableColumn("Usuń") { row in
+            TableColumn("table.remove") { row in
                 Toggle("", isOn: Binding(
                     get: { model.candidates.first(where: { $0.id == row.id })?.isSelected ?? false },
                     set: { model.setSelected(candidateId: row.id, selected: $0) }
@@ -169,28 +171,28 @@ struct FilesTabView: View {
                 .labelsHidden()
             }
             .width(44)
-            TableColumn("Ścieżka") { row in
+            TableColumn("table.path") { row in
                 Text(shortPath(row.displayPath))
                     .help(row.displayPath)
             }
             .width(min: 200)
-            TableColumn("Rozmiar") { row in
+            TableColumn("table.size") { row in
                 Text(ByteFormat.display(bytes: row.sizeBytes))
                     .monospacedDigit()
             }
             .width(100)
-            TableColumn("Kategoria") { row in
-                Text(row.category)
+            TableColumn("table.category") { row in
+                Text(MacCleanerCoreL10n.message(row.category))
                     .lineLimit(2)
             }
             .width(min: 140)
-            TableColumn("Ryzyko") { row in
+            TableColumn("table.risk") { row in
                 Text("\(row.risk) — \(riskLabel(row.risk))")
                     .foregroundStyle(riskColor(row.risk))
             }
             .width(min: 120)
-            TableColumn("Admin") { row in
-                Text(row.requiresAdmin ? "Tak" : "Nie")
+            TableColumn("table.admin") { row in
+                Text(row.requiresAdmin ? MacCleanerL10n.ui("label.yes") : MacCleanerL10n.ui("label.no"))
             }
             .width(52)
         }
@@ -202,14 +204,8 @@ struct FilesTabView: View {
     }
 
     private func riskLabel(_ r: Int) -> String {
-        switch r {
-        case 1: "niski"
-        case 2: "niski+"
-        case 3: "średni"
-        case 4: "wysoki"
-        case 5: "niebezpieczny"
-        default: "?"
-        }
+        guard (1 ... 5).contains(r) else { return MacCleanerL10n.ui("risk.unknown") }
+        return MacCleanerL10n.ui("risk.\(r)")
     }
 
     private func riskColor(_ r: Int) -> Color {

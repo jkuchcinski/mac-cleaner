@@ -1,0 +1,32 @@
+"preset.user_caches" = "Cache użytkownika (~/Library/Caches)";
+"preset.user_logs" = "Logi użytkownika (~/Library/Logs)";
+"preset.xcode_derived_data" = "Xcode DerivedData";
+"preset.xcode_archives" = "Xcode Archives";
+"preset.core_simulator_caches" = "CoreSimulator — cache";
+"preset.user_tmp" = "Folder tymczasowy użytkownika (var/folders/…/T)";
+"preset.system_caches" = "Cache systemowy (/Library/Caches) — wymaga administratora";
+"preset.system_logs" = "Logi systemowe (/private/var/log) — wymaga administratora";
+
+"vm.clean.moved_trash" = "Przeniesiono do Kosza: %@ — miejsce zwolnisz po opróżnieniu Kosza.";
+"vm.clean.admin_removed" = "Usunięto z uprawnieniami administratora (szac.): %@.";
+"vm.clean.none_selected" = "Nie zaznaczono pozycji do przetworzenia.";
+"vm.trash.emptied" = "Opróżniono Kosz (szac. zwolniono): %@.";
+
+"docker.vm.connecting" = "Łączenie z Docker Desktop…";
+"docker.vm.unused_images" = "Nieużywane obrazy: %d.";
+"docker.vm.removed" = "Usunięto obrazy Dockera (szac. zwolniono): %@.";
+"docker.vm.no_images_selected" = "Nie zaznaczono obrazów do usunięcia.";
+
+"trash.error.intro" = "Nie udało się opróżnić Kosza przez Findera. W Ustawieniach systemowych → Prywatność i bezpieczeństwo → Automatyzacja zezwól Mac Cleaner na sterowanie Finderem (albo opróżnij Kosz ręcznie z Findera).";
+"trash.error.finder_line" = "Finder/AppleScript: %@";
+"trash.error.manual_line" = "Próba ręczna (fragment): %@";
+"trash.error.manual_more" = "\n… i jeszcze %d.";
+
+"docker.cli.command_failed" = "Docker (%1$@) zakończył się kodem %2$d. %3$@";
+"docker.hint.daemon" = "Nie można połączyć się z Docker Desktop. Uruchom Docker Desktop i poczekaj, aż silnik będzie gotowy.";
+"docker.hint.no_binary" = "Nie znaleziono polecenia „docker”. Zainstaluj Docker Desktop lub dodaj CLI do PATH.";
+
+"clean.error.recycle" = "%@: %@";
+"clean.error.admin_not_allowed" = "Ścieżka spoza listy dozwolonych dla trybu administratora: %@";
+"clean.error.admin_failed" = "Operacja z uprawnieniami administratora nie powiodła się: %@";
+"clean.error.exit_code" = "Kod %d";

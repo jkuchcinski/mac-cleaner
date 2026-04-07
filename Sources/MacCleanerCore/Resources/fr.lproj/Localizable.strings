@@ -1,0 +1,32 @@
+"preset.user_caches" = "Caches utilisateur (~/Library/Caches)";
+"preset.user_logs" = "Journaux utilisateur (~/Library/Logs)";
+"preset.xcode_derived_data" = "Xcode DerivedData";
+"preset.xcode_archives" = "Archives Xcode";
+"preset.core_simulator_caches" = "Caches CoreSimulator";
+"preset.user_tmp" = "Dossier temporaire utilisateur (var/folders/…/T)";
+"preset.system_caches" = "Caches système (/Library/Caches) — administrateur requis";
+"preset.system_logs" = "Journaux système (/private/var/log) — administrateur requis";
+
+"vm.clean.moved_trash" = "Déplacé vers la Corbeille : %@ — l’espace disque est récupéré après vidage de la Corbeille.";
+"vm.clean.admin_removed" = "Supprimé avec droits administrateur (est.) : %@.";
+"vm.clean.none_selected" = "Aucun élément sélectionné à traiter.";
+"vm.trash.emptied" = "Corbeille vidée (est. libéré) : %@.";
+
+"docker.vm.connecting" = "Connexion à Docker Desktop…";
+"docker.vm.unused_images" = "Images inutilisées : %d.";
+"docker.vm.removed" = "Images Docker supprimées (est. libéré) : %@.";
+"docker.vm.no_images_selected" = "Aucune image sélectionnée pour suppression.";
+
+"trash.error.intro" = "Impossible de vider la Corbeille via le Finder. Dans Réglages système → Confidentialité et sécurité → Automatisation, autorisez Mac Cleaner à contrôler le Finder (ou videz la Corbeille manuellement).";
+"trash.error.finder_line" = "Finder/AppleScript : %@";
+"trash.error.manual_line" = "Tentative manuelle (extrait) : %@";
+"trash.error.manual_more" = "\n… et %d de plus.";
+
+"docker.cli.command_failed" = "Docker (%1$@) s’est terminé avec le code %2$d. %3$@";
+"docker.hint.daemon" = "Impossible de se connecter à Docker Desktop. Lancez Docker Desktop et attendez que le moteur soit prêt.";
+"docker.hint.no_binary" = "La commande « docker » est introuvable. Installez Docker Desktop ou ajoutez le CLI au PATH.";
+
+"clean.error.recycle" = "%@ : %@";
+"clean.error.admin_not_allowed" = "Chemin hors liste autorisée pour le mode administrateur : %@";
+"clean.error.admin_failed" = "L’opération administrateur a échoué : %@";
+"clean.error.exit_code" = "Code %d";

@@ -1,0 +1,69 @@
+"app.name" = "Mac Cleaner";
+
+"tab.files" = "Soubory";
+"tab.docker" = "Docker";
+
+"files.presets_title" = "Předvolby skenování";
+"files.skip_cloud" = "Neskenovat obsah složek synchronizovaných v cloudu (iCloud Drive, OneDrive, …)";
+"files.risk_show" = "Zobrazit kandidáty s rizikem do:";
+"action.scan" = "Skenovat";
+"action.cancel_scan" = "Zrušit sken";
+"action.clean_selected" = "Vyčistit vybrané";
+"action.estimate_trash" = "Odhadnout Koš";
+"action.empty_trash" = "Vyprázdnit Koš…";
+"files.trash_estimate_fmt" = "Odhad Koše: %@";
+"files.session_total_fmt" = "Tato relace (celkem zpracováno): %@";
+"files.full_disk_hint" = "Pokud sken nevidí části ~/Library, udělte Úplný přístup k disku: Nastavení systému → Soukromí a zabezpečení.";
+"files.progress_fmt" = "Zpracováno: %d, kandidáti: %d, přeskočeno (cloud): %d";
+
+"alert.empty_trash.title" = "Vyprázdnit Koš?";
+"alert.empty_trash.cancel" = "Zrušit";
+"alert.empty_trash.next" = "Pokračovat";
+"alert.empty_trash.message_fmt" = "Veškerý obsah Koše tohoto uživatele bude trvale odstraněn (včetně souborů z Finderu), na všech dostupných svazcích. Akci nelze vrátit zpět.\n\nOdhadovaná velikost: %@.";
+"alert.confirm_empty.title" = "Potvrzení";
+"alert.confirm_empty.message" = "Rozumím, že soubory zmizí natrvalo a z této aplikace je nebude možné obnovit.";
+"action.empty_trash_confirm" = "Vyprázdnit Koš";
+"alert.trash_failed.title" = "Koš se nepodařilo vyprázdnit";
+"button.ok" = "OK";
+
+"table.remove" = "Odstranit";
+"table.path" = "Cesta";
+"table.size" = "Velikost";
+"table.category" = "Kategorie";
+"table.risk" = "Riziko";
+"table.admin" = "Admin";
+"table.image" = "Image";
+
+"label.yes" = "Ano";
+"label.no" = "Ne";
+
+"risk.1" = "nízké";
+"risk.2" = "nízké+";
+"risk.3" = "střední";
+"risk.4" = "vysoké";
+"risk.5" = "nebezpečné";
+"risk.unknown" = "?";
+
+"docker.title" = "Image Docker";
+"docker.blurb" = "Sken najde image, na které neodkazuje žádný kontejner. Riziko 2 — visící vrstvy (repozitář „<none>“), 3 — otagované, ale nepoužívané.";
+"docker.risk_show" = "Zobrazit s rizikem do:";
+"docker.analyzing" = "Analýza image a kontejnerů…";
+"docker.session_fmt" = "Tato relace (Docker, odhad): %@";
+"docker.footer" = "Je vyžadován Docker Desktop (běžící engine) a CLI `docker` v PATH. „Nepoužívaný“ znamená, že žádný kontejner (ani zastavený) na image neodkazuje. Odstranění image nesmaže svazky.";
+"docker.error_title_single" = "Docker";
+"docker.error_title_plural" = "Chyby Dockeru";
+"docker.error_intro_fmt" = "Počet zpráv: %d. Zkontrolujte, že Docker Desktop běží, image nepoužívá kontejner ani nadřazená vrstva a že můžete spustit `docker rmi`.";
+
+"docker.risk.2" = "visící / mezilehlá";
+"docker.risk.3" = "nepoužívaná (tag)";
+
+"sheet.clean_errors.title" = "Některé položky nešlo přesunout do Koše";
+"sheet.clean_errors.intro_fmt" = "Počet zpráv: %d. Časté příčiny: soubory v použití, chráněné složky nebo chybějící „Úplný přístup k disku“ v nastavení systému.";
+"sheet.copy_list" = "Kopírovat seznam";
+"sheet.close" = "Zavřít";
+
+"copyright.prefix" = "Copyright © 2026 ";
+"copyright.suffix" = " a přispěvatelé Mac Cleaner";
+"copyright.company" = "Decent Code Sp. z o.o.";
+
+"menu.about" = "O aplikaci Mac Cleaner";

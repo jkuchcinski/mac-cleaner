@@ -6,16 +6,15 @@ public enum TrashServiceError: Error, LocalizedError, Sendable {
     public var errorDescription: String? {
         switch self {
         case let .finderAndManualFailed(finder, manual):
-            var s =
-                "Nie udało się opróżnić Kosza przez Findera. Upewnij się, że w Ustawieniach → Prywatność → Automatyzacja Mac Cleaner ma dostęp do Findera (lub spróbuj opróżnić Kosz ręcznie z Findera).\n\n"
+            var s = MacCleanerCoreL10n.message("trash.error.intro") + "\n\n"
             if !finder.isEmpty {
-                s += "Finder/AppleScript: \(finder)\n\n"
+                s += MacCleanerCoreL10n.message("trash.error.finder_line", finder) + "\n\n"
             }
             if !manual.isEmpty {
                 let sample = manual.prefix(5).joined(separator: "\n")
-                s += "Próba ręczna (fragment): \(sample)"
+                s += MacCleanerCoreL10n.message("trash.error.manual_line", sample)
                 if manual.count > 5 {
-                    s += "\n… i \(manual.count - 5) więcej."
+                    s += MacCleanerCoreL10n.message("trash.error.manual_more", manual.count - 5)
                 }
             }
             return s

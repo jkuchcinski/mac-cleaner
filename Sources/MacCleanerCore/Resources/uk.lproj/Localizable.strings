@@ -1,0 +1,32 @@
+"preset.user_caches" = "Кеш користувача (~/Library/Caches)";
+"preset.user_logs" = "Журнали користувача (~/Library/Logs)";
+"preset.xcode_derived_data" = "Xcode DerivedData";
+"preset.xcode_archives" = "Архіви Xcode";
+"preset.core_simulator_caches" = "Кеш CoreSimulator";
+"preset.user_tmp" = "Тимчасова тека користувача (var/folders/…/T)";
+"preset.system_caches" = "Системний кеш (/Library/Caches) — потрібні права адміністратора";
+"preset.system_logs" = "Системні журнали (/private/var/log) — потрібні права адміністратора";
+
+"vm.clean.moved_trash" = "Переміщено в Кошик: %@ — місце на диску звільниться після спорожнення Кошика.";
+"vm.clean.admin_removed" = "Видалено з правами адміністратора (орієнтовно): %@.";
+"vm.clean.none_selected" = "Не вибрано жодного елемента для обробки.";
+"vm.trash.emptied" = "Кошик спорожнено (орієнтовно звільнено): %@.";
+
+"docker.vm.connecting" = "Підключення до Docker Desktop…";
+"docker.vm.unused_images" = "Невикористані образи: %d.";
+"docker.vm.removed" = "Образи Docker видалено (орієнтовно звільнено): %@.";
+"docker.vm.no_images_selected" = "Не вибрано образів для видалення.";
+
+"trash.error.intro" = "Не вдалося спорожнити Кошик через Finder. У «Системні параметри» → «Конфіденційність і безпека» → «Автоматизація» дозвольте Mac Cleaner керувати Finder (або спорожніть Кошик вручну).";
+"trash.error.finder_line" = "Finder/AppleScript: %@";
+"trash.error.manual_line" = "Ручна спроба (уривок): %@";
+"trash.error.manual_more" = "\n… і ще %d.";
+
+"docker.cli.command_failed" = "Docker (%1$@) завершився з кодом %2$d. %3$@";
+"docker.hint.daemon" = "Не вдається підключитися до Docker Desktop. Запустіть Docker Desktop і зачекайте готовності рушія.";
+"docker.hint.no_binary" = "Команду «docker» не знайдено. Встановіть Docker Desktop або додайте CLI до PATH.";
+
+"clean.error.recycle" = "%@: %@";
+"clean.error.admin_not_allowed" = "Шлях поза дозволеним списком для режиму адміністратора: %@";
+"clean.error.admin_failed" = "Операцію адміністратора не виконано: %@";
+"clean.error.exit_code" = "Код %d";

@@ -1,0 +1,69 @@
+"app.name" = "Mac Cleaner";
+
+"tab.files" = "File";
+"tab.docker" = "Docker";
+
+"files.presets_title" = "Predefiniti di scansione";
+"files.skip_cloud" = "Non analizzare il contenuto delle cartelle sincronizzate nel cloud (iCloud Drive, OneDrive, …)";
+"files.risk_show" = "Mostra candidati con rischio fino a:";
+"action.scan" = "Scansiona";
+"action.cancel_scan" = "Annulla scansione";
+"action.clean_selected" = "Pulisci selezione";
+"action.estimate_trash" = "Stima Cestino";
+"action.empty_trash" = "Svuota Cestino…";
+"files.trash_estimate_fmt" = "Stima Cestino: %@";
+"files.session_total_fmt" = "Questa sessione (totale elaborato): %@";
+"files.full_disk_hint" = "Se la scansione non vede parti di ~/Library, concedi Accesso completo al disco: Impostazioni di Sistema → Privacy e sicurezza.";
+"files.progress_fmt" = "Elaborati: %d, candidati: %d, saltati (cloud): %d";
+
+"alert.empty_trash.title" = "Svuotare il Cestino?";
+"alert.empty_trash.cancel" = "Annulla";
+"alert.empty_trash.next" = "Continua";
+"alert.empty_trash.message_fmt" = "Tutti gli elementi nel Cestino di questo utente verranno eliminati in modo permanente (anche quelli aggiunti dal Finder), su tutti i volumi disponibili. Operazione irreversibile.\n\nDimensione stimata: %@.";
+"alert.confirm_empty.title" = "Conferma";
+"alert.confirm_empty.message" = "Capisco che i file saranno persi in modo permanente e non potranno essere ripristinati da questa app.";
+"action.empty_trash_confirm" = "Svuota Cestino";
+"alert.trash_failed.title" = "Impossibile svuotare il Cestino";
+"button.ok" = "OK";
+
+"table.remove" = "Rimuovi";
+"table.path" = "Percorso";
+"table.size" = "Dimensione";
+"table.category" = "Categoria";
+"table.risk" = "Rischio";
+"table.admin" = "Admin";
+"table.image" = "Immagine";
+
+"label.yes" = "Sì";
+"label.no" = "No";
+
+"risk.1" = "basso";
+"risk.2" = "basso+";
+"risk.3" = "medio";
+"risk.4" = "alto";
+"risk.5" = "pericoloso";
+"risk.unknown" = "?";
+
+"docker.title" = "Immagini Docker";
+"docker.blurb" = "La scansione trova immagini a cui nessun container fa riferimento. Rischio 2 — layer orfani (repository «<none>»), 3 — taggate ma non usate.";
+"docker.risk_show" = "Mostra con rischio fino a:";
+"docker.analyzing" = "Analisi di immagini e container…";
+"docker.session_fmt" = "Questa sessione (Docker, stima): %@";
+"docker.footer" = "Servono Docker Desktop (motore avviato) e la CLI `docker` nel PATH. «Non usata» = nessun container (nemmeno fermato) referenzia l’immagine. Rimuovere l’immagine non elimina i volumi.";
+"docker.error_title_single" = "Docker";
+"docker.error_title_plural" = "Errori Docker";
+"docker.error_intro_fmt" = "Numero di messaggi: %d. Verifica che Docker Desktop sia in esecuzione, l’immagine non sia usata da un container o layer padre e che tu possa eseguire `docker rmi`.";
+
+"docker.risk.2" = "orfana / intermedia";
+"docker.risk.3" = "non usata (tag)";
+
+"sheet.clean_errors.title" = "Alcuni elementi non sono stati spostati nel Cestino";
+"sheet.clean_errors.intro_fmt" = "Numero di messaggi: %d. Cause comuni: file in uso, cartelle protette o mancanza di «Accesso completo al disco» nelle Impostazioni di Sistema.";
+"sheet.copy_list" = "Copia elenco";
+"sheet.close" = "Chiudi";
+
+"copyright.prefix" = "Copyright © 2026 ";
+"copyright.suffix" = " e contributori Mac Cleaner";
+"copyright.company" = "Decent Code Sp. z o.o.";
+
+"menu.about" = "Informazioni su Mac Cleaner";

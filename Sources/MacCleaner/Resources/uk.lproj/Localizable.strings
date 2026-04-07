@@ -1,0 +1,69 @@
+"app.name" = "Mac Cleaner";
+
+"tab.files" = "Файли";
+"tab.docker" = "Docker";
+
+"files.presets_title" = "Передналаштування сканування";
+"files.skip_cloud" = "Не сканувати вміст хмарних тек (iCloud Drive, OneDrive, …)";
+"files.risk_show" = "Показувати кандидатів із ризиком до:";
+"action.scan" = "Сканувати";
+"action.cancel_scan" = "Скасувати сканування";
+"action.clean_selected" = "Очистити вибране";
+"action.estimate_trash" = "Оцінити кошик";
+"action.empty_trash" = "Спорожнити кошик…";
+"files.trash_estimate_fmt" = "Оцінка кошика: %@";
+"files.session_total_fmt" = "Ця сесія (усього оброблено): %@";
+"files.full_disk_hint" = "Якщо скан не бачить частини ~/Library, надайте повний доступ до диска: «Системні параметри» → «Конфіденційність і безпека».";
+"files.progress_fmt" = "Оброблено: %d, кандидати: %d, пропущено (хмара): %d";
+
+"alert.empty_trash.title" = "Спорожнити кошик?";
+"alert.empty_trash.cancel" = "Скасувати";
+"alert.empty_trash.next" = "Далі";
+"alert.empty_trash.message_fmt" = "Увесь вміст кошика цього користувача буде остаточно видалено (включно з файлами з Finder), на всіх доступних томах. Дію не скасувати.\n\nОрієнтовний розмір: %@.";
+"alert.confirm_empty.title" = "Підтвердження";
+"alert.confirm_empty.message" = "Розумію, що файли зникнуть назавжди й їх не можна буде відновити з цієї програми.";
+"action.empty_trash_confirm" = "Спорожнити кошик";
+"alert.trash_failed.title" = "Не вдалося спорожнити кошик";
+"button.ok" = "OK";
+
+"table.remove" = "Видалити";
+"table.path" = "Шлях";
+"table.size" = "Розмір";
+"table.category" = "Категорія";
+"table.risk" = "Ризик";
+"table.admin" = "Адмін";
+"table.image" = "Образ";
+
+"label.yes" = "Так";
+"label.no" = "Ні";
+
+"risk.1" = "низький";
+"risk.2" = "низький+";
+"risk.3" = "середній";
+"risk.4" = "високий";
+"risk.5" = "небезпечний";
+"risk.unknown" = "?";
+
+"docker.title" = "Образи Docker";
+"docker.blurb" = "Скан знаходить образи, на які не посилається жоден контейнер. Ризик 2 — «висячі» шари (репозиторій «<none>»), 3 — з тегом, але невикористані.";
+"docker.risk_show" = "Показувати з ризиком до:";
+"docker.analyzing" = "Аналіз образів і контейнерів…";
+"docker.session_fmt" = "Ця сесія (Docker, орієнтовно): %@";
+"docker.footer" = "Потрібні Docker Desktop (запущений рушій) і CLI `docker` у PATH. «Невикористаний» означає, що жоден контейнер (навіть зупинений) не посилається на образ. Видалення образу не затирає томи.";
+"docker.error_title_single" = "Docker";
+"docker.error_title_plural" = "Помилки Docker";
+"docker.error_intro_fmt" = "Кількість повідомлень: %d. Переконайтеся, що Docker Desktop запущено, образ не використовується контейнером або батьківським шаром і що можна виконати `docker rmi`.";
+
+"docker.risk.2" = "висячий / проміжний";
+"docker.risk.3" = "невикористаний (тег)";
+
+"sheet.clean_errors.title" = "Деякі елементи не вдалося перемістити в кошик";
+"sheet.clean_errors.intro_fmt" = "Кількість повідомлень: %d. Типові причини: файли у використанні, захищені теки або відсутній «Повний доступ до диска» в «Системних параметрах».";
+"sheet.copy_list" = "Копіювати список";
+"sheet.close" = "Закрити";
+
+"copyright.prefix" = "Copyright © 2026 ";
+"copyright.suffix" = " та учасники Mac Cleaner";
+"copyright.company" = "Decent Code Sp. z o.o.";
+
+"menu.about" = "Про Mac Cleaner";

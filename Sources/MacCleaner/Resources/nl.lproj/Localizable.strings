@@ -1,0 +1,69 @@
+"app.name" = "Mac Cleaner";
+
+"tab.files" = "Bestanden";
+"tab.docker" = "Docker";
+
+"files.presets_title" = "Scanvoorinstellingen";
+"files.skip_cloud" = "Inhoud van cloudgesynchroniseerde mappen niet scannen (iCloud Drive, OneDrive, …)";
+"files.risk_show" = "Toon kandidaten met risico tot:";
+"action.scan" = "Scannen";
+"action.cancel_scan" = "Scan annuleren";
+"action.clean_selected" = "Selectie opschonen";
+"action.estimate_trash" = "Prullenbak schatten";
+"action.empty_trash" = "Prullenbak legen…";
+"files.trash_estimate_fmt" = "Prullenbak (schatting): %@";
+"files.session_total_fmt" = "Deze sessie (totaal verwerkt): %@";
+"files.full_disk_hint" = "Als de scan delen van ~/Library mist, geef Volledige schijftoegang: Systeeminstellingen → Privacy en beveiliging.";
+"files.progress_fmt" = "Verwerkt: %d, kandidaten: %d, overgeslagen (cloud): %d";
+
+"alert.empty_trash.title" = "Prullenbak legen?";
+"alert.empty_trash.cancel" = "Annuleer";
+"alert.empty_trash.next" = "Doorgaan";
+"alert.empty_trash.message_fmt" = "Alle items in de Prullenbak van deze gebruiker worden permanent verwijderd (ook via Finder toegevoegd), op alle beschikbare volumes. Dit kan niet ongedaan worden gemaakt.\n\nGeschatte grootte: %@.";
+"alert.confirm_empty.title" = "Bevestiging";
+"alert.confirm_empty.message" = "Ik begrijp dat bestanden permanent verdwijnen en niet vanuit deze app kunnen worden hersteld.";
+"action.empty_trash_confirm" = "Prullenbak legen";
+"alert.trash_failed.title" = "Prullenbak kon niet worden geleegd";
+"button.ok" = "OK";
+
+"table.remove" = "Verwijder";
+"table.path" = "Pad";
+"table.size" = "Grootte";
+"table.category" = "Categorie";
+"table.risk" = "Risico";
+"table.admin" = "Admin";
+"table.image" = "Image";
+
+"label.yes" = "Ja";
+"label.no" = "Nee";
+
+"risk.1" = "laag";
+"risk.2" = "laag+";
+"risk.3" = "gemiddeld";
+"risk.4" = "hoog";
+"risk.5" = "gevaarlijk";
+"risk.unknown" = "?";
+
+"docker.title" = "Docker-images";
+"docker.blurb" = "De scan vindt images waarnaar geen container verwijst. Risico 2 — zwevende lagen (repository „<none>”), 3 — getagd maar ongebruikt.";
+"docker.risk_show" = "Toon met risico tot:";
+"docker.analyzing" = "Images en containers analyseren…";
+"docker.session_fmt" = "Deze sessie (Docker, geschat): %@";
+"docker.footer" = "Docker Desktop (actieve engine) en de `docker`-CLI in PATH zijn vereist. „Ongebruikt“ betekent: geen container (ook niet gestopt) verwijst naar deze image. Volumes worden niet gewist.";
+"docker.error_title_single" = "Docker";
+"docker.error_title_plural" = "Docker-fouten";
+"docker.error_intro_fmt" = "Aantal berichten: %d. Controleer of Docker Desktop draait, de image niet door een container of bovenliggende laag wordt gebruikt en of je `docker rmi` mag uitvoeren.";
+
+"docker.risk.2" = "zwevend / tussentijds";
+"docker.risk.3" = "ongebruikt (tag)";
+
+"sheet.clean_errors.title" = "Sommige items konden niet naar de Prullenbak";
+"sheet.clean_errors.intro_fmt" = "Aantal berichten: %d. Veelvoorkomende oorzaken: bestanden in gebruik, beveiligde mappen of ontbrekende „Volledige schijftoegang“ in Systeeminstellingen.";
+"sheet.copy_list" = "Lijst kopiëren";
+"sheet.close" = "Sluiten";
+
+"copyright.prefix" = "Copyright © 2026 ";
+"copyright.suffix" = " en Mac Cleaner-bijdragers";
+"copyright.company" = "Decent Code Sp. z o.o.";
+
+"menu.about" = "Over Mac Cleaner";

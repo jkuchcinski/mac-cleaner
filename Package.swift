@@ -3,6 +3,7 @@ import PackageDescription
 
 let package = Package(
     name: "MacCleaner",
+    defaultLocalization: "en",
     platforms: [
         .macOS(.v13),
     ],
@@ -12,12 +13,14 @@ let package = Package(
     targets: [
         .target(
             name: "MacCleanerCore",
-            path: "Sources/MacCleanerCore"
+            path: "Sources/MacCleanerCore",
+            resources: [.process("Resources")]
         ),
         .executableTarget(
             name: "MacCleaner",
             dependencies: ["MacCleanerCore"],
-            path: "Sources/MacCleaner"
+            path: "Sources/MacCleaner",
+            resources: [.process("Resources")]
         ),
         .testTarget(
             name: "MacCleanerTests",

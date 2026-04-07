@@ -1,0 +1,69 @@
+"app.name" = "Mac Cleaner";
+
+"tab.files" = "Files";
+"tab.docker" = "Docker";
+
+"files.presets_title" = "Scan presets";
+"files.skip_cloud" = "Do not scan inside cloud-synced folders (iCloud Drive, OneDrive, …)";
+"files.risk_show" = "Show candidates with risk up to:";
+"action.scan" = "Scan";
+"action.cancel_scan" = "Cancel scan";
+"action.clean_selected" = "Clean selected";
+"action.estimate_trash" = "Estimate Trash";
+"action.empty_trash" = "Empty Trash…";
+"files.trash_estimate_fmt" = "Trash estimate: %@";
+"files.session_total_fmt" = "This session (total processed): %@";
+"files.full_disk_hint" = "If the scan misses parts of ~/Library, grant Full Disk Access: System Settings → Privacy & Security → Full Disk Access.";
+"files.progress_fmt" = "Processed: %d, candidates: %d, skipped (cloud): %d";
+
+"alert.empty_trash.title" = "Empty Trash?";
+"alert.empty_trash.cancel" = "Cancel";
+"alert.empty_trash.next" = "Continue";
+"alert.empty_trash.message_fmt" = "All items in the Trash for this user will be permanently removed (including files you put there in Finder), on all available volumes. This cannot be undone.\n\nEstimated size: %@.";
+"alert.confirm_empty.title" = "Confirmation";
+"alert.confirm_empty.message" = "I understand files will be permanently gone and cannot be restored from this app.";
+"action.empty_trash_confirm" = "Empty Trash";
+"alert.trash_failed.title" = "Could not empty Trash";
+"button.ok" = "OK";
+
+"table.remove" = "Remove";
+"table.path" = "Path";
+"table.size" = "Size";
+"table.category" = "Category";
+"table.risk" = "Risk";
+"table.admin" = "Admin";
+"table.image" = "Image";
+
+"label.yes" = "Yes";
+"label.no" = "No";
+
+"risk.1" = "low";
+"risk.2" = "low+";
+"risk.3" = "medium";
+"risk.4" = "high";
+"risk.5" = "dangerous";
+"risk.unknown" = "?";
+
+"docker.title" = "Docker images";
+"docker.blurb" = "The scan finds images that no container references. Risk 2 — dangling layers (repository “<none>”), 3 — tagged but unused.";
+"docker.risk_show" = "Show with risk up to:";
+"docker.analyzing" = "Analyzing images and containers…";
+"docker.session_fmt" = "This session (Docker, est.): %@";
+"docker.footer" = "Docker Desktop (engine running) and the `docker` CLI in PATH are required. “Unused” means no container (including stopped) references this image. Removing an image does not delete volumes.";
+"docker.error_title_single" = "Docker";
+"docker.error_title_plural" = "Docker errors";
+"docker.error_intro_fmt" = "Number of messages: %d. Check that Docker Desktop is running, the image is not used by a container or parent layer, and you can run `docker rmi`.";
+
+"docker.risk.2" = "dangling / intermediate";
+"docker.risk.3" = "unused (tag)";
+
+"sheet.clean_errors.title" = "Some items could not be moved to the Trash";
+"sheet.clean_errors.intro_fmt" = "Number of messages: %d. Common causes: files in use, protected folders, or missing “Full Disk Access” in System Settings → Privacy & Security.";
+"sheet.copy_list" = "Copy list";
+"sheet.close" = "Close";
+
+"copyright.prefix" = "Copyright © 2026 ";
+"copyright.suffix" = " and Mac Cleaner contributors";
+"copyright.company" = "Decent Code Sp. z o.o.";
+
+"menu.about" = "About Mac Cleaner";

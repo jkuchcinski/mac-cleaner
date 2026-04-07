@@ -1,0 +1,69 @@
+"app.name" = "Mac Cleaner";
+
+"tab.files" = "Ficheiros";
+"tab.docker" = "Docker";
+
+"files.presets_title" = "Predefinições de análise";
+"files.skip_cloud" = "Não analisar o conteúdo de pastas sincronizadas na cloud (iCloud Drive, OneDrive, …)";
+"files.risk_show" = "Mostrar candidatos com risco até:";
+"action.scan" = "Analisar";
+"action.cancel_scan" = "Cancelar análise";
+"action.clean_selected" = "Limpar seleção";
+"action.estimate_trash" = "Estimar Lixo";
+"action.empty_trash" = "Esvaziar Lixo…";
+"files.trash_estimate_fmt" = "Estimativa do Lixo: %@";
+"files.session_total_fmt" = "Esta sessão (total processado): %@";
+"files.full_disk_hint" = "Se a análise não vir partes de ~/Library, conceda Acesso total ao disco: Definições do Sistema → Privacidade e segurança.";
+"files.progress_fmt" = "Processados: %d, candidatos: %d, ignorados (cloud): %d";
+
+"alert.empty_trash.title" = "Esvaziar o Lixo?";
+"alert.empty_trash.cancel" = "Cancelar";
+"alert.empty_trash.next" = "Continuar";
+"alert.empty_trash.message_fmt" = "Todos os itens no Lixo deste utilizador serão removidos permanentemente (incluindo os adicionados no Finder), em todos os volumes disponíveis. Não pode ser anulado.\n\nTamanho estimado: %@.";
+"alert.confirm_empty.title" = "Confirmação";
+"alert.confirm_empty.message" = "Compreendo que os ficheiros desaparecem de forma permanente e não podem ser restaurados a partir desta app.";
+"action.empty_trash_confirm" = "Esvaziar Lixo";
+"alert.trash_failed.title" = "Não foi possível esvaziar o Lixo";
+"button.ok" = "OK";
+
+"table.remove" = "Remover";
+"table.path" = "Caminho";
+"table.size" = "Tamanho";
+"table.category" = "Categoria";
+"table.risk" = "Risco";
+"table.admin" = "Admin";
+"table.image" = "Imagem";
+
+"label.yes" = "Sim";
+"label.no" = "Não";
+
+"risk.1" = "baixo";
+"risk.2" = "baixo+";
+"risk.3" = "médio";
+"risk.4" = "alto";
+"risk.5" = "perigoso";
+"risk.unknown" = "?";
+
+"docker.title" = "Imagens Docker";
+"docker.blurb" = "A análise encontra imagens a que nenhum contentor aponta. Risco 2 — camadas órfãs (repositório «<none>»), 3 — etiquetadas mas não usadas.";
+"docker.risk_show" = "Mostrar com risco até:";
+"docker.analyzing" = "A analisar imagens e contentores…";
+"docker.session_fmt" = "Esta sessão (Docker, est.): %@";
+"docker.footer" = "É necessário o Docker Desktop (motor em execução) e a CLI `docker` no PATH. «Não utilizada» significa que nenhum contentor (nem parado) referencia a imagem. Remover a imagem não apaga volumes.";
+"docker.error_title_single" = "Docker";
+"docker.error_title_plural" = "Erros do Docker";
+"docker.error_intro_fmt" = "Número de mensagens: %d. Verifique se o Docker Desktop está em execução, a imagem não é usada por um contentor ou camada superior e se pode executar `docker rmi`.";
+
+"docker.risk.2" = "órfã / intermédia";
+"docker.risk.3" = "não utilizada (etiqueta)";
+
+"sheet.clean_errors.title" = "Alguns itens não puderam ser movidos para o Lixo";
+"sheet.clean_errors.intro_fmt" = "Número de mensagens: %d. Causas comuns: ficheiros em uso, pastas protegidas ou falta de «Acesso total ao disco» nas Definições do Sistema.";
+"sheet.copy_list" = "Copiar lista";
+"sheet.close" = "Fechar";
+
+"copyright.prefix" = "Copyright © 2026 ";
+"copyright.suffix" = " e contribuidores do Mac Cleaner";
+"copyright.company" = "Decent Code Sp. z o.o.";
+
+"menu.about" = "Acerca do Mac Cleaner";

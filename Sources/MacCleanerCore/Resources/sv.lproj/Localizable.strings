@@ -1,0 +1,32 @@
+"preset.user_caches" = "Användarcache (~/Library/Caches)";
+"preset.user_logs" = "Användarloggar (~/Library/Logs)";
+"preset.xcode_derived_data" = "Xcode DerivedData";
+"preset.xcode_archives" = "Xcode-arkiv";
+"preset.core_simulator_caches" = "CoreSimulator-cache";
+"preset.user_tmp" = "Användarens tempmapp (var/folders/…/T)";
+"preset.system_caches" = "Systemcache (/Library/Caches) — kräver administratör";
+"preset.system_logs" = "Systemloggar (/private/var/log) — kräver administratör";
+
+"vm.clean.moved_trash" = "Flyttat till Papperskorgen: %@ — utrymmet frigörs när du tömmer Papperskorgen.";
+"vm.clean.admin_removed" = "Borttaget med administratörsrättigheter (uppskattat): %@.";
+"vm.clean.none_selected" = "Inga objekt valda att bearbeta.";
+"vm.trash.emptied" = "Papperskorgen tömdes (uppskattat frigjort): %@.";
+
+"docker.vm.connecting" = "Ansluter till Docker Desktop…";
+"docker.vm.unused_images" = "Oanvända avbildningar: %d.";
+"docker.vm.removed" = "Docker-avbildningar borttagna (uppskattat frigjort): %@.";
+"docker.vm.no_images_selected" = "Inga avbildningar valda för borttagning.";
+
+"trash.error.intro" = "Kunde inte tömma Papperskorgen via Finder. Under Systeminställningar → Integritet och säkerhet → Automatisering, tillåt Mac Cleaner att styra Finder (eller töm Papperskorgen manuellt).";
+"trash.error.finder_line" = "Finder/AppleScript: %@";
+"trash.error.manual_line" = "Manuellt försök (utdrag): %@";
+"trash.error.manual_more" = "\n… och %d till.";
+
+"docker.cli.command_failed" = "Docker (%1$@) avslutades med kod %2$d. %3$@";
+"docker.hint.daemon" = "Kan inte ansluta till Docker Desktop. Starta Docker Desktop och vänta tills motorn är redo.";
+"docker.hint.no_binary" = "Kommandot «docker» hittades inte. Installera Docker Desktop eller lägg till CLI i PATH.";
+
+"clean.error.recycle" = "%@: %@";
+"clean.error.admin_not_allowed" = "Sökväg utanför tillåtelselista för administratörsläge: %@";
+"clean.error.admin_failed" = "Administratörsåtgärd misslyckades: %@";
+"clean.error.exit_code" = "Kod %d";

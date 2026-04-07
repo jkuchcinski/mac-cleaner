@@ -35,7 +35,13 @@ public enum CleanService: Sendable {
             await withCheckedContinuation { (continuation: CheckedContinuation<Void, Never>) in
                 NSWorkspace.shared.recycle([item.url]) { _, error in
                     if let error {
-                        errors.append("\(item.displayPath): \(error.localizedDescription)")
+                        errors.append(
+                            MacCleanerCoreL10n.message(
+                                "clean.error.recycle",
+                                item.displayPath,
+                                error.localizedDescription
+                            )
+                        )
                     } else {
                         movedToTrashBytes += item.sizeBytes
                     }
@@ -47,7 +53,9 @@ public enum CleanService: Sendable {
         let allowedAdmin = adminItems.filter { PrivilegedPathAllowlist.isAllowed(url: $0.url) }
         let blockedAdmin = adminItems.filter { !PrivilegedPathAllowlist.isAllowed(url: $0.url) }
         for item in blockedAdmin {
-            errors.append("Ścieżka spoza allowlist dla trybu administratora: \(item.displayPath)")
+            errors.append(
+                MacCleanerCoreL10n.message("clean.error.admin_not_allowed", item.displayPath)
+            )
         }
 
         let paths = allowedAdmin.map(\.displayPath)
@@ -56,7 +64,12 @@ public enum CleanService: Sendable {
                 try await PrivilegedRemoval.remove(paths: paths)
                 privilegedRemovedBytes += allowedAdmin.reduce(0) { $0 + $1.sizeBytes }
             } catch {
-                errors.append("Operacja z uprawnieniami administratora nie powiodła się: \(error.localizedDescription)")
+                errors.append(
+                    MacCleanerCoreL10n.message(
+                        "clean.error.admin_failed",
+                        error.localizedDescription
+                    )
+                )
             }
         }
 
@@ -102,7 +115,9 @@ private enum PrivilegedRemoval: Sendable {
 
         if process.terminationStatus != 0 {
             let errData = errPipe.fileHandleForReading.readDataToEndOfFile()
-            let msg = String(data: errData, encoding: .utf8) ?? "Kod \(process.terminationStatus)"
+            let msg =
+                String(data: errData, encoding: .utf8)
+                ?? MacCleanerCoreL10n.message("clean.error.exit_code", process.terminationStatus)
             throw NSError(
                 domain: "MacCleaner",
                 code: Int(process.terminationStatus),

@@ -14,20 +14,16 @@ struct DockerTabView: View {
                     .foregroundStyle(.secondary)
             }
             if model.sessionReclaimedBytes > 0 {
-                Text("Ta sesja (Docker, szac.): \(ByteFormat.display(bytes: model.sessionReclaimedBytes))")
+                Text(MacCleanerL10n.ui("docker.session_fmt", ByteFormat.display(bytes: model.sessionReclaimedBytes)))
                     .font(.headline)
             }
             progressSection
             Divider()
             dockerTable
             Spacer(minLength: 0)
-            Text(
-                "Wymagany jest Docker Desktop (silnik uruchomiony) oraz CLI `docker` w PATH. " +
-                    "„Nieużywany” = żaden kontener (także zatrzymany) nie wskazuje tego obrazu. " +
-                    "Usuwanie obrazu nie kasuje wolumenów."
-            )
-            .font(.caption2)
-            .foregroundStyle(.tertiary)
+            Text("docker.footer")
+                .font(.caption2)
+                .foregroundStyle(.tertiary)
         }
         .padding(16)
         .sheet(isPresented: Binding(
@@ -35,8 +31,10 @@ struct DockerTabView: View {
             set: { if !$0 { model.dockerErrorLines = [] } }
         )) {
             CleanErrorsSheet(
-                title: model.dockerErrorLines.count == 1 ? "Docker" : "Błędy Dockera",
-                intro: dockerErrorIntro(count: model.dockerErrorLines.count),
+                title: model.dockerErrorLines.count == 1
+                    ? MacCleanerL10n.ui("docker.error_title_single")
+                    : MacCleanerL10n.ui("docker.error_title_plural"),
+                intro: MacCleanerL10n.ui("docker.error_intro_fmt", model.dockerErrorLines.count),
                 lines: model.dockerErrorLines
             ) {
                 model.dockerErrorLines = []
@@ -46,16 +44,13 @@ struct DockerTabView: View {
 
     private var header: some View {
         VStack(alignment: .leading, spacing: 10) {
-            Text("Obrazy Docker")
+            Text("docker.title")
                 .font(.subheadline.weight(.semibold))
-            Text(
-                "Skan wykrywa obrazy, do których nie odnosi się żaden kontener. " +
-                    "Ryzyko 2 — warstwy wiszące (repozytorium „<none>”), 3 — otagowane, ale nieużywane."
-            )
-            .font(.caption)
-            .foregroundStyle(.secondary)
+            Text("docker.blurb")
+                .font(.caption)
+                .foregroundStyle(.secondary)
             HStack(spacing: 12) {
-                Text("Pokaż z ryzykiem do:")
+                Text("docker.risk_show")
                 Picker("", selection: $model.maxRiskShown) {
                     ForEach(2 ... 5, id: \.self) { r in
                         Text("\(r) — \(dockerRiskLabel(r))").tag(r)
@@ -63,11 +58,11 @@ struct DockerTabView: View {
                 }
                 .frame(width: 200)
                 Spacer()
-                Button("Skanuj") {
+                Button("action.scan") {
                     model.scan()
                 }
                 .disabled(model.isScanning)
-                Button("Wyczyść zaznaczone") {
+                Button("action.clean_selected") {
                     Task { await model.clean() }
                 }
                 .disabled(model.isCleaning || model.visibleCandidates.filter(\.isSelected).isEmpty)
@@ -85,7 +80,7 @@ struct DockerTabView: View {
             if model.isScanning {
                 HStack(spacing: 8) {
                     ProgressView()
-                    Text("Analiza obrazów i kontenerów…")
+                    Text("docker.analyzing")
                         .font(.caption)
                         .foregroundStyle(.secondary)
                 }
@@ -95,7 +90,7 @@ struct DockerTabView: View {
 
     private var dockerTable: some View {
         Table(model.visibleCandidates) {
-            TableColumn("Usuń") { row in
+            TableColumn("table.remove") { row in
                 Toggle("", isOn: Binding(
                     get: { model.candidates.first(where: { $0.id == row.id })?.isSelected ?? false },
                     set: { model.setSelected(candidateId: row.id, selected: $0) }
@@ -103,18 +98,18 @@ struct DockerTabView: View {
                 .labelsHidden()
             }
             .width(44)
-            TableColumn("Obraz") { row in
+            TableColumn("table.image") { row in
                 Text(row.displayReference)
                     .lineLimit(2)
                     .help(row.imageId)
             }
             .width(min: 180)
-            TableColumn("Rozmiar") { row in
+            TableColumn("table.size") { row in
                 Text(ByteFormat.display(bytes: row.sizeBytes))
                     .monospacedDigit()
             }
             .width(100)
-            TableColumn("Ryzyko") { row in
+            TableColumn("table.risk") { row in
                 Text("\(row.risk) — \(dockerRiskLabel(row.risk))")
                     .foregroundStyle(dockerRiskColor(row.risk))
             }
@@ -124,26 +119,15 @@ struct DockerTabView: View {
 
     private func dockerRiskLabel(_ r: Int) -> String {
         switch r {
-        case 2: "wiszący / pośredni"
-        case 3: "nieużywany (tag)"
-        default: riskLabelGeneric(r)
+        case 2: return MacCleanerL10n.ui("docker.risk.2")
+        case 3: return MacCleanerL10n.ui("docker.risk.3")
+        default: return riskLabelGeneric(r)
         }
     }
 
     private func riskLabelGeneric(_ r: Int) -> String {
-        switch r {
-        case 1: "niski"
-        case 2: "niski+"
-        case 3: "średni"
-        case 4: "wysoki"
-        case 5: "niebezpieczny"
-        default: "?"
-        }
-    }
-
-    private func dockerErrorIntro(count: Int) -> String {
-        "Liczba komunikatów: \(count). Sprawdź, czy Docker Desktop jest uruchomiony, obraz nie jest używany przez kontener " +
-            "lub warstwę nadrzędną, oraz czy masz uprawnienia do `docker rmi`."
+        guard (1 ... 5).contains(r) else { return MacCleanerL10n.ui("risk.unknown") }
+        return MacCleanerL10n.ui("risk.\(r)")
     }
 
     private func dockerRiskColor(_ r: Int) -> Color {

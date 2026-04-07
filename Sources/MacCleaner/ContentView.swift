@@ -12,11 +12,11 @@ struct ContentView: View {
             TabView {
                 FilesTabView()
                     .tabItem {
-                        Label("Pliki", systemImage: "folder")
+                        Label("tab.files", systemImage: "folder")
                     }
                 DockerTabView()
                     .tabItem {
-                        Label("Docker", systemImage: "cube.box")
+                        Label("tab.docker", systemImage: "cube.box")
                     }
             }
             .frame(maxWidth: .infinity, maxHeight: .infinity)
@@ -24,10 +24,10 @@ struct ContentView: View {
             Divider()
 
             HStack(spacing: 0) {
-                Text("Copyright © 2026 ")
+                Text("copyright.prefix")
                     .foregroundStyle(.tertiary)
-                Link("Decent Code Sp. z o.o.", destination: Self.decentCodeURL)
-                Text(" and Mac Cleaner contributors")
+                Link("copyright.company", destination: Self.decentCodeURL)
+                Text("copyright.suffix")
                     .foregroundStyle(.tertiary)
             }
             .font(.caption2)

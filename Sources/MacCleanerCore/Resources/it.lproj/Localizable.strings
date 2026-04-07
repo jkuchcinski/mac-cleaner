@@ -1,0 +1,32 @@
+"preset.user_caches" = "Cache utente (~/Library/Caches)";
+"preset.user_logs" = "Log utente (~/Library/Logs)";
+"preset.xcode_derived_data" = "Xcode DerivedData";
+"preset.xcode_archives" = "Archivi Xcode";
+"preset.core_simulator_caches" = "Cache CoreSimulator";
+"preset.user_tmp" = "Cartella temporanea utente (var/folders/…/T)";
+"preset.system_caches" = "Cache di sistema (/Library/Caches) — richiede amministratore";
+"preset.system_logs" = "Log di sistema (/private/var/log) — richiede amministratore";
+
+"vm.clean.moved_trash" = "Spostato nel Cestino: %@ — lo spazio si recupera svuotando il Cestino.";
+"vm.clean.admin_removed" = "Rimosso con privilegi di amministratore (stim.): %@.";
+"vm.clean.none_selected" = "Nessun elemento selezionato da elaborare.";
+"vm.trash.emptied" = "Cestino svuotato (stim. liberato): %@.";
+
+"docker.vm.connecting" = "Connessione a Docker Desktop…";
+"docker.vm.unused_images" = "Immagini non usate: %d.";
+"docker.vm.removed" = "Immagini Docker rimosse (stim. liberato): %@.";
+"docker.vm.no_images_selected" = "Nessuna immagine selezionata per la rimozione.";
+
+"trash.error.intro" = "Impossibile svuotare il Cestino tramite Finder. In Impostazioni di Sistema → Privacy e sicurezza → Automazione consenti a Mac Cleaner di controllare Finder (o svuota il Cestino manualmente).";
+"trash.error.finder_line" = "Finder/AppleScript: %@";
+"trash.error.manual_line" = "Tentativo manuale (estratto): %@";
+"trash.error.manual_more" = "\n… e altri %d.";
+
+"docker.cli.command_failed" = "Docker (%1$@) terminato con codice %2$d. %3$@";
+"docker.hint.daemon" = "Impossibile connettersi a Docker Desktop. Avvia Docker Desktop e attendi che il motore sia pronto.";
+"docker.hint.no_binary" = "Comando «docker» non trovato. Installa Docker Desktop o aggiungi il CLI al PATH.";
+
+"clean.error.recycle" = "%@: %@";
+"clean.error.admin_not_allowed" = "Percorso fuori dall’elenco consentito per la modalità amministratore: %@";
+"clean.error.admin_failed" = "Operazione amministratore non riuscita: %@";
+"clean.error.exit_code" = "Codice %d";

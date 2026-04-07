@@ -1,0 +1,69 @@
+"app.name" = "Mac Cleaner";
+
+"tab.files" = "Pliki";
+"tab.docker" = "Docker";
+
+"files.presets_title" = "Presety skanowania";
+"files.skip_cloud" = "Nie skanuj zawartości folderów chmurowych (iCloud Drive, OneDrive, …)";
+"files.risk_show" = "Pokaż kandydatów z ryzykiem do:";
+"action.scan" = "Skanuj";
+"action.cancel_scan" = "Anuluj skan";
+"action.clean_selected" = "Wyczyść zaznaczone";
+"action.estimate_trash" = "Oszacuj Kosz";
+"action.empty_trash" = "Opróżnij Kosz…";
+"files.trash_estimate_fmt" = "Szacunek Kosza: %@";
+"files.session_total_fmt" = "Ta sesja (przetworzono łącznie): %@";
+"files.full_disk_hint" = "Jeśli skan nie widzi części ~/Library, nadaj aplikacji Pełny dostęp do dysku: Ustawienia systemowe → Prywatność i bezpieczeństwo → Pełny dostęp do dysku.";
+"files.progress_fmt" = "Przetworzono: %d, kandydaci: %d, pominięto (chmura): %d";
+
+"alert.empty_trash.title" = "Opróżnić Kosz?";
+"alert.empty_trash.cancel" = "Anuluj";
+"alert.empty_trash.next" = "Dalej";
+"alert.empty_trash.message_fmt" = "Zostanie trwale usunięta cała zawartość Kosza na tym koncie (także pliki wrzucone ręcznie z Findera), na wszystkich dostępnych woluminach. Operacja jest nieodwracalna.\n\nSzacowany rozmiar: %@.";
+"alert.confirm_empty.title" = "Potwierdzenie";
+"alert.confirm_empty.message" = "Rozumiem, że pliki znikną na stałe i nie będzie można ich przywrócić z tej aplikacji.";
+"action.empty_trash_confirm" = "Opróżnij Kosz";
+"alert.trash_failed.title" = "Nie udało się opróżnić Kosza";
+"button.ok" = "OK";
+
+"table.remove" = "Usuń";
+"table.path" = "Ścieżka";
+"table.size" = "Rozmiar";
+"table.category" = "Kategoria";
+"table.risk" = "Ryzyko";
+"table.admin" = "Admin";
+"table.image" = "Obraz";
+
+"label.yes" = "Tak";
+"label.no" = "Nie";
+
+"risk.1" = "niski";
+"risk.2" = "niski+";
+"risk.3" = "średni";
+"risk.4" = "wysoki";
+"risk.5" = "niebezpieczny";
+"risk.unknown" = "?";
+
+"docker.title" = "Obrazy Docker";
+"docker.blurb" = "Skan wykrywa obrazy, do których nie odnosi się żaden kontener. Ryzyko 2 — warstwy wiszące (repozytorium „<none>”), 3 — otagowane, ale nieużywane.";
+"docker.risk_show" = "Pokaż z ryzykiem do:";
+"docker.analyzing" = "Analiza obrazów i kontenerów…";
+"docker.session_fmt" = "Ta sesja (Docker, szac.): %@";
+"docker.footer" = "Wymagany jest Docker Desktop (silnik uruchomiony) oraz CLI `docker` w PATH. „Nieużywany” = żaden kontener (także zatrzymany) nie wskazuje tego obrazu. Usuwanie obrazu nie kasuje wolumenów.";
+"docker.error_title_single" = "Docker";
+"docker.error_title_plural" = "Błędy Dockera";
+"docker.error_intro_fmt" = "Liczba komunikatów: %d. Sprawdź, czy Docker Desktop jest uruchomiony, obraz nie jest używany przez kontener lub warstwę nadrzędną oraz czy masz uprawnienia do `docker rmi`.";
+
+"docker.risk.2" = "wiszący / pośredni";
+"docker.risk.3" = "nieużywany (tag)";
+
+"sheet.clean_errors.title" = "Część pozycji nie trafiła do Kosza";
+"sheet.clean_errors.intro_fmt" = "Liczba komunikatów: %d. Często przyczyną jest to, że pliki są używane przez inne aplikacje, system blokuje przeniesienie (np. foldery chronione) albo aplikacja nie ma „Pełnego dostępu do dysku” w Ustawieniach systemowych → Prywatność i bezpieczeństwo.";
+"sheet.copy_list" = "Kopiuj listę";
+"sheet.close" = "Zamknij";
+
+"copyright.prefix" = "Copyright © 2026 ";
+"copyright.suffix" = " oraz współtwórcy Mac Cleaner";
+"copyright.company" = "Decent Code Sp. z o.o.";
+
+"menu.about" = "O programie Mac Cleaner";
